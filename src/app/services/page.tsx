@@ -1,6 +1,6 @@
 import Link from "next/link";
-import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
+import ServicesShowcase from "@/components/ServicesShowcase";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -51,19 +51,19 @@ export default function Services() {
   return (
     <main className="flex-1 flex flex-col min-w-0">
       <div className="max-w-5xl mx-auto w-full">
-        <header className="flex justify-between items-center mb-16 mt-20 lg:mt-8">
-          <Navigation />
-        </header>
-
         <section className="mb-16">
           <h1 className="font-headline text-4xl lg:text-6xl font-bold tracking-tighter mb-6 leading-tight break-words">
-            GoHighLevel Expert & AI Automation Developer
+            AI Automation System Expert
           </h1>
           <p className="text-lg text-on-surface-variant leading-relaxed font-body max-w-3xl">
             I help businesses capture, nurture and convert more leads with GoHighLevel automation, n8n workflows and AI.
             Below are the services I offer, with real projects for each.
           </p>
         </section>
+
+        <div className="mb-16 -mx-4">
+          <ServicesShowcase />
+        </div>
 
         <div className="space-y-8 mb-16">
           {services.map((s) => (

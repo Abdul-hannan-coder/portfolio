@@ -1,7 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import InteractiveGallery from "@/components/InteractiveGallery";
 import portfolioData from "@/lib/portfolio-data";
@@ -107,11 +106,6 @@ export default async function ProjectDetailPage({ params }: PageProps) {
       `}} />
 
       <div className="max-w-5xl mx-auto w-full px-4 md:px-0">
-        {/* Header with Navigation */}
-        <header className="flex justify-between items-center mb-12 mt-20 lg:mt-8">
-          <Navigation />
-        </header>
-
         {/* Back Link */}
         <div className="mb-8">
           <Link

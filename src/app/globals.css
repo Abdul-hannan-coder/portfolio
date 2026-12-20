@@ -5,6 +5,16 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme {
+  /* shadcn-style aliases so the amna-portfolio sidebar classes work unchanged */
+  --color-foreground: var(--color-on-surface);
+  --color-muted: var(--color-surface-container-high);
+  --color-muted-foreground: var(--color-on-surface-variant);
+  --color-border: rgba(78, 70, 50, 0.45);
+  --color-card: var(--color-surface-container-low);
+  --color-sidebar: var(--color-surface-container-low);
+  --color-primary-foreground: var(--color-on-primary);
+  --color-secondary-foreground: var(--color-on-secondary);
+  --color-ring: var(--color-primary);
   --color-primary-container: #ffcc00;
   --color-surface: #131313;
   --color-on-primary-container: #6f5700;
@@ -235,4 +245,13 @@ body {
 
 .primary-gradient-bg {
   background: linear-gradient(135deg, #f1c100, #ffcc00);
+}
+
+/* Sidebar width: the sidebar and the page content both follow this one value, so they
+   always move together. A script in the layout sets data-sidebar before first paint. */
+:root {
+  --sb-w: 18rem;
+}
+html[data-sidebar="collapsed"] {
+  --sb-w: 4.5rem;
 }

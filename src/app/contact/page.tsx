@@ -1,6 +1,5 @@
 "use client";
 
-import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import portfolioData from "@/lib/portfolio-data";
 import { ShinyText } from "@/components/ui/shiny-text";
@@ -60,11 +59,6 @@ export default function Contact() {
   return (
     <main className="flex-1 flex flex-col min-w-0">
       <div className="max-w-7xl mx-auto w-full">
-        {/* Header with Tabs Navigation */}
-        <header className="flex justify-between items-center mb-16 mt-20 lg:mt-8">
-          <Navigation />
-        </header>
-
         {/* Content Area */}
         <section className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start mb-24">
           {/* Editorial Headline (Asymmetric) */}

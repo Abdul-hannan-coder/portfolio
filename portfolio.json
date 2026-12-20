@@ -153,6 +153,11 @@
       "name": "Email",
       "href": "abdulhannan.personal@gmail.com",
       "icon": "email"
+    },
+    {
+      "name": "Upwork",
+      "href": "https://www.upwork.com/freelancers/~01cb7c7475c8571810",
+      "icon": "upwork"
     }
   ],
   "certifications": [
@@ -236,6 +241,102 @@
       "image": "/Enzo.jpeg",
       "name": "Enzo",
       "role": "Technical Architect"
+    }
+  ],
+  "services": [
+    {
+      "id": "ghl-booking-systems",
+      "title": "GoHighLevel Booking Systems",
+      "description": "End-to-end appointment booking in GoHighLevel: service menus, calendars for each appointment type, and booking forms, with every booking landing straight in your calendar and CRM pipeline.",
+      "image": "/generated/service-ghl-booking-systems.webp",
+      "fallbackImage": "/images/services/ghl-booking-systems.svg"
+    },
+    {
+      "id": "follow-up-automation",
+      "title": "Follow-up & Reminder Automations",
+      "description": "Automated SMS and email confirmations, reminders, and follow-ups that reduce no-shows and keep leads warm without anyone on your team sending messages by hand.",
+      "image": "/generated/service-follow-up-automation.webp",
+      "fallbackImage": "/images/services/follow-up-automation.svg"
+    },
+    {
+      "id": "crm-pipelines",
+      "title": "CRM Setup & Pipeline Management",
+      "description": "CRM configuration with clean contact records, tags, custom fields, and pipeline stages, so you can see where every lead and client stands at a glance.",
+      "image": "/generated/service-crm-pipelines.webp",
+      "fallbackImage": "/images/services/crm-pipelines.svg"
+    },
+    {
+      "id": "n8n-ai-automation",
+      "title": "n8n, Webhooks & AI Automation",
+      "description": "Custom n8n workflows and webhook integrations that connect GoHighLevel with your other tools, with AI steps where they save time, such as drafting content, qualifying leads, or routing messages.",
+      "image": "/generated/service-n8n-ai-automation.webp",
+      "fallbackImage": "/images/services/n8n-ai-automation.svg"
+    },
+    {
+      "id": "funnels-lead-gen",
+      "title": "Sales Funnels & Lead Generation",
+      "description": "Funnels, landing pages, and lead capture forms built in GoHighLevel and wired into automations that nurture and convert prospects automatically.",
+      "image": "/generated/service-funnels-lead-gen.webp",
+      "fallbackImage": "/images/services/funnels-lead-gen.svg"
+    },
+    {
+      "id": "newsletter-content-ops",
+      "title": "Newsletter & Content Operations",
+      "description": "Automated newsletters and content workflows that keep your audience engaged on a consistent schedule while removing the repetitive manual steps.",
+      "image": "/generated/service-newsletter-content-ops.webp",
+      "fallbackImage": "/images/services/newsletter-content-ops.svg"
+    }
+  ],
+  "technologies": [
+    {
+      "id": "gohighlevel",
+      "name": "GoHighLevel",
+      "category": "CRM & Automation"
+    },
+    {
+      "id": "retell-ai",
+      "name": "Retell AI",
+      "category": "Voice AI Agents"
+    },
+    {
+      "id": "vapi",
+      "name": "Vapi AI",
+      "category": "Voice AI Agents"
+    },
+    {
+      "id": "n8n",
+      "name": "n8n",
+      "category": "Workflow Automation"
+    },
+    {
+      "id": "make",
+      "name": "Make.com",
+      "category": "Workflow Automation"
+    },
+    {
+      "id": "zapier",
+      "name": "Zapier",
+      "category": "App Integrations"
+    },
+    {
+      "id": "twilio",
+      "name": "Twilio",
+      "category": "SMS & Voice APIs"
+    },
+    {
+      "id": "html",
+      "name": "HTML",
+      "category": "Web Markup"
+    },
+    {
+      "id": "css",
+      "name": "CSS",
+      "category": "Web Styling"
+    },
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "category": "Web Scripting"
     }
   ]
 }

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+<defs>
+  <radialGradient id="bg" cx="50%" cy="38%" r="75%"><stop offset="0" stop-color="#2a2618"/><stop offset="0.55" stop-color="#1a1918"/><stop offset="1" stop-color="#121212"/></radialGradient>
+  <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#ffffff" fill-opacity="0.05"/></pattern>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe08b"/><stop offset="1" stop-color="#f1c100"/></linearGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000" flood-opacity="0.45"/></filter>
+</defs>
+<rect width="400" height="500" fill="url(#bg)"/>
+<rect width="400" height="500" fill="url(#dots)"/>
+<g id="content" transform="translate(200 56) scale(0.8) translate(-200 -90)">
+<!-- incoming leads -->
+<g fill="#d2c5ab">
+  <circle cx="110" cy="104" r="5" fill-opacity="0.5"/><circle cx="150" cy="92" r="4" fill-opacity="0.4"/><circle cx="196" cy="100" r="5" fill-opacity="0.6"/>
+  <circle cx="240" cy="90" r="4" fill-opacity="0.45"/><circle cx="286" cy="102" r="5" fill-opacity="0.5"/><circle cx="130" cy="124" r="4" fill-opacity="0.6"/>
+  <circle cx="176" cy="122" r="4.5" fill-opacity="0.7"/><circle cx="222" cy="126" r="4" fill-opacity="0.65"/><circle cx="264" cy="122" r="4.5" fill-opacity="0.6"/>
+</g>
+<!-- funnel bands -->
+<g filter="url(#shadow)">
+  <path d="M84 144 H316 L292 190 H108 Z" fill="#353534"/>
+  <path d="M112 198 H288 L266 244 H134 Z" fill="#2f2e2d"/>
+  <path d="M138 252 H262 L242 298 H158 Z" fill="#2a2928"/>
+  <path d="M162 306 H238 L224 340 H176 Z" fill="url(#gold)"/>
+</g>
+<!-- band labels (abstract bars) -->
+<rect x="170" y="163" width="60" height="6" rx="3" fill="#d2c5ab" fill-opacity="0.55"/>
+<rect x="176" y="217" width="48" height="6" rx="3" fill="#d2c5ab" fill-opacity="0.5"/>
+<rect x="182" y="271" width="36" height="6" rx="3" fill="#d2c5ab" fill-opacity="0.45"/>
+<rect x="186" y="320" width="28" height="6" rx="3" fill="#3d2f00" fill-opacity="0.8"/>
+<!-- converted lead -->
+<path d="M200 344 V364" stroke="#f1c100" stroke-width="2" stroke-dasharray="3 4"/>
+<g filter="url(#glow)"><circle cx="200" cy="380" r="13" fill="url(#gold)"/></g>
+<path d="M194 380 l4 4 l8 -9" stroke="#3d2f00" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- follow-up badges -->
+<g filter="url(#shadow)">
+  <circle cx="322" cy="262" r="22" fill="#262524" stroke="#4e4632"/>
+  <circle cx="78" cy="262" r="22" fill="#262524" stroke="#4e4632"/>
+</g>
+<path d="M314 268 h16 l-2 -3 v-6 a6 6 0 0 0 -12 0 v6 z M319 271 a3 3 0 0 0 6 0" fill="none" stroke="#f1c100" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="330" cy="252" r="4" fill="#ff6b5b"/>
+<path d="M68 254 h20 a3 3 0 0 1 3 3 v9 a3 3 0 0 1 -3 3 h-12 l-6 5 v-5 h-2 a3 3 0 0 1 -3 -3 v-9 a3 3 0 0 1 3 -3 z" fill="none" stroke="#f1c100" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M100 262 C 118 262, 120 276, 134 276 M300 262 C 282 262, 280 284, 262 284" stroke="#f1c100" stroke-opacity="0.4" stroke-width="1.5" fill="none" stroke-dasharray="3 4"/>
+</g>
+</svg>
