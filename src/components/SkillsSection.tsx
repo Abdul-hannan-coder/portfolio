@@ -3,15 +3,13 @@
 
 import { motion, useInView } from "framer-motion";
 import { useRef, ReactNode } from "react";
-import { Phone, AudioLines, Code2 } from "lucide-react";
+import { Code2 } from "lucide-react";
+import { TECH_ICONS } from "@/components/tech-icons";
+import portfolioData from "@/lib/portfolio-data";
 import { ShinyText } from "@/components/ui/shiny-text";
 import {
   SiNextdotjs,
   SiReact,
-  SiN8N,
-  SiMake,
-  SiZapier,
-  SiTwilio,
   SiShopify,
   SiWordpress,
   SiRedux,
@@ -28,17 +26,6 @@ const ICON_SIZE = 24;
 const skillMap: Record<string, ReactNode> = {
   "Next.js": <SiNextdotjs size={ICON_SIZE} color="#ffffff" />,
   "React": <SiReact size={ICON_SIZE} color="#61DAFB" />,
-  "Gohighlevel Automation": (
-    <span className="font-headline text-base font-extrabold text-[#2BAAFF]">
-      HL
-    </span>
-  ),
-  "n8n": <SiN8N size={ICON_SIZE} color="#EA4B71" />,
-  "Make": <SiMake size={ICON_SIZE} color="#6D00CC" />,
-  "Zapier": <SiZapier size={ICON_SIZE} color="#FF4F00" />,
-  "Vapi": <AudioLines size={ICON_SIZE} className="text-[#5D5FEF]" />,
-  "Retell.ai": <Phone size={ICON_SIZE} className="text-[#FF4F4F]" />,
-  "Twilio": <SiTwilio size={ICON_SIZE} color="#F22F46" />,
   "Shopify": <SiShopify size={ICON_SIZE} color="#7AB55C" />,
   "WordPress": <SiWordpress size={ICON_SIZE} color="#21759B" />,
   "Redux": <SiRedux size={ICON_SIZE} color="#764ABC" />,
@@ -47,7 +34,17 @@ const skillMap: Record<string, ReactNode> = {
   "Vercel": <SiVercel size={ICON_SIZE} color="#ffffff" />,
 };
 
+/** the Technologies list: display name -> brand icon id (see tech-icons.tsx) */
+const TECH_ID: Record<string, string> = Object.fromEntries(
+  portfolioData.technologies.map((t) => [t.name, t.id])
+);
+
 function getIcon(skillName: string): ReactNode {
+  const tech = TECH_ICONS[TECH_ID[skillName]];
+  if (tech) {
+    const Icon = tech.icon;
+    return <Icon className="size-6" aria-hidden />;
+  }
   return skillMap[skillName] || <Code2 size={ICON_SIZE} className="text-primary" />;
 }
 
@@ -100,7 +97,7 @@ export default function SkillsSection({
   const isInView = useInView(ref, { once: true, margin: "-80px" });
 
   // Only render skills we have an icon for.
-  const mappedSkills = skills.filter((skill) => skill in skillMap);
+  const mappedSkills = skills.filter((skill) => skill in TECH_ID || skill in skillMap);
 
   return (
     <div ref={ref} className="skills-section-modern">

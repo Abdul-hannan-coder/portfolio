@@ -43,7 +43,7 @@ export function NotchedProjectCard({
   title,
   description,
   image,
-  fallbackImage = "/pf.png",
+  fallbackImage = "/abdul-hannan-portrait.png",
   imageAlt = "",
   badge,
   tags = [],

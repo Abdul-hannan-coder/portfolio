@@ -44,9 +44,9 @@ export default function FilteredProjects() {
           <NotchedProjectCard
             key={project.slug}
             href={`/projects/${project.slug}`}
-            title={project.title}
+            title={project.cardTitle ?? project.title}
             description={project.cardDescription ?? project.description}
-            image={project.image[0] || "/pf.png"}
+            image={project.image[0] || "/abdul-hannan-portrait.png"}
             imageAlt={`${project.title} project thumbnail`}
             badge={project.date}
             tags={project.technologies.slice(0, 4)}

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, Sora } from "next/font/google";
 import Sidebar from "@/components/Sidebar";
+import ProfileHero from "@/components/ProfileHero";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import "./globals.css";
 
@@ -34,7 +35,7 @@ const jsonLd = {
       "@id": "https://www.abdulhannan.dev/#person",
       name: "Abdul Hannan",
       url: "https://www.abdulhannan.dev",
-      image: "https://www.abdulhannan.dev/pf.png",
+      image: "https://www.abdulhannan.dev/abdul-hannan-portrait.png",
       jobTitle: "GoHighLevel & AI Automation Developer",
       description: SITE_DESCRIPTION,
       address: { "@type": "PostalAddress", addressLocality: "Lahore", addressCountry: "PK" },
@@ -115,6 +116,7 @@ export default function RootLayout({
           <Sidebar />
           <div className="relative z-10 transition-[padding-left] duration-300 ease-[cubic-bezier(0.4,0,0.2,1)] motion-reduce:transition-none lg:pl-[var(--sb-w)]">
             <div className="mx-auto max-w-[68rem] py-10 px-6 sm:px-10 lg:px-14">
+              <ProfileHero />
               {children}
             </div>
           </div>

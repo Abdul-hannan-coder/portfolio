@@ -2,7 +2,6 @@ import Footer from "@/components/Footer";
 import TechnologiesSection from "@/components/TechnologiesSection";
 import { AnimatedServices } from "@/components/ui/animated-services";
 import Testimonials from "@/components/Testimonials";
-import { ShinyText } from "@/components/ui/shiny-text";
 import portfolioData from "@/lib/portfolio-data";
 import type { Metadata } from "next";
 
@@ -13,34 +12,18 @@ export const metadata: Metadata = {
 };
 
 export default function About() {
-  const { about, personal, testimonials } = portfolioData;
+  const { about, testimonials } = portfolioData;
 
   return (
     <main className="flex-1 flex flex-col min-w-0">
       <div className="max-w-5xl mx-auto w-full">
-        {/* Bio Section: The Editorial Alchemist Style */}
+        {/* About: same plain heading and prose as the amna-portfolio */}
         <section className="mb-16 relative">
-          <div className="grid grid-cols-12 gap-x-10 gap-y-8 items-start">
-            <div className="col-span-12 lg:col-span-8">
-              <h1 className="font-headline text-4xl lg:text-6xl font-bold tracking-tighter mb-6 leading-tight lg:leading-none uppercase break-words">
-                {about.title} <ShinyText text={about.highlightedTitle} />
-              </h1>
-              <div className="space-y-5 text-base lg:text-[17px] text-on-surface-variant leading-relaxed font-body">
-                {about.paragraphs.map((para: string, index: number) => (
-                  <p key={index}>{para}</p>
-                ))}
-              </div>
-            </div>
-            <div className="col-span-12 lg:col-span-4 lg:mt-1">
-              <div className="bg-surface-container-low p-6 rounded-xl border-l-4 border-primary/30 editorial-shadow">
-                <span className="font-label text-xs uppercase tracking-widest text-on-secondary-container mb-4 block">
-                  Current Status
-                </span>
-                <p className="font-body text-on-surface italic">
-                  &ldquo;{personal.tagline}&rdquo;
-                </p>
-              </div>
-            </div>
+          <h1 className="text-xl font-bold mb-4">About</h1>
+          <div className="max-w-3xl space-y-4 text-base text-on-surface-variant leading-relaxed font-body">
+            {about.paragraphs.map((para: string, index: number) => (
+              <p key={index}>{para}</p>
+            ))}
           </div>
         </section>
 

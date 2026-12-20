@@ -3,17 +3,18 @@
     "name": "Abdul Hannan ",
     "initials": "AH",
     "title": "Full Stack Automation Developer ",
-    "subtitle": "I am a GoHighLevel (GHL) expert and AI automation developer. I build CRM automation, lead generation funnels, n8n workflows and AI chatbots that capture, nurture and convert leads for local businesses, agencies and B2B SaaS teams.",
+    "subtitle": "I'm Abdul Hannan, and I have 2 years of professional experience designing and automating the systems behind med spa growth: lead capture, instant response, booking, reminders and follow-up, all running together so every enquiry is answered, every consultation gets booked and your team spends less time on manual work.",
     "tagline": "GoHighLevel Expert & AI Automation Developer",
-    "profileImage": "/pf.png",
-    "heroImage": "/pf.png"
+    "profileImage": "/abdul-hannan-portrait.png",
+    "heroImage": "/abdul-hannan-portrait.png"
   },
   "about": {
     "title": "Meet",
     "highlightedTitle": "ABDUL HANNAN",
     "paragraphs": [
-      "I am a GoHighLevel expert and AI automation developer based in Lahore, Pakistan. I build GoHighLevel (GHL) automation for lead qualification, appointment booking, UTM and call tracking, funnels, SMS and email follow-up, and conversational workflows that drive acquisition and conversion.",
-      "My implementations connect CRMs, n8n workflows, Supabase backends and AI services into production-ready pipelines for chatbots, voice agents and content automation. The result is less manual work, a steadier lead flow, and better customer engagement and retention."
+      "I'm Abdul Hannan, a GoHighLevel and AI automation specialist based in Lahore, Pakistan, working with med spas and aesthetic clinics. I help clinics stop losing consultations and bookings to slow replies and manual follow-up.",
+      "I build the booking pages, calendars and CRM pipelines in GoHighLevel, then automate the confirmations, reminders and follow-ups around them over SMS and email. Leads from Meta and Google ads are captured, tagged and answered instantly, and n8n workflows, webhooks and AI chatbots or voice agents connect everything to your other tools.",
+      "The outcome: new leads get a reply in seconds, consultations book themselves, reminders send themselves, and your front desk gets its time back."
     ]
   },
   "navigation": [
@@ -41,9 +42,68 @@
   "timeline": [
     {
       "type": "work",
+      "icon": "work",
+      "iconColor": "blue",
+      "title": "Automation and System Expert",
+      "location": "United States",
+      "period": "Aug 2026 - Present",
+      "description": [
+        "Design and run the automation systems behind client lead capture, follow-up and booking.",
+        "Connect CRM, messaging and workflow tools into one system so enquiries are answered quickly and manual work is cut down."
+      ],
+      "skills": [
+        "GoHighLevel",
+        "n8n",
+        "Automation Strategies"
+      ],
+      "company": "AdsThatConverts",
+      "companyUrl": "https://www.adsthatconverts.com"
+    },
+    {
+      "type": "work",
+      "icon": "work",
+      "iconColor": "blue",
+      "title": "Junior Automation Expert",
+      "location": "United States",
+      "period": "Oct 2026 - Present",
+      "description": [
+        "Build and maintain automation workflows that connect business tools and remove repetitive manual work.",
+        "Support the team on integrations, testing and day-to-day improvements to live automations."
+      ],
+      "skills": [
+        "n8n",
+        "Automation Strategies"
+      ],
+      "company": "BuildDesk.ai",
+      "companyUrl": "https://builddesk.ai"
+    },
+    {
+      "type": "work",
+      "icon": "work",
+      "iconColor": "blue",
+      "title": "Freelance Automation Systems Specialist",
+      "location": "Remote (Global Clients / Upwork / Fiverr)",
+      "period": "2023 - Present",
+      "description": [
+        "Architected and delivered custom software solutions, SaaS products, and high-converting marketing funnels for numerous international clients.",
+        "Integrated intelligent AI automations using n8n and GoHighLevel to overhaul client lead generation and cut down customer support workloads.",
+        "Developed highly responsive, beautiful frontend architectures using Next.js, React, and Tailwind CSS tailored closely to client expectations."
+      ],
+      "skills": [
+        "Next.js",
+        "Tailwind CSS",
+        "GoHighLevel",
+        "Automation Strategies",
+        "Client Communication"
+      ],
+      "company": "Freelance",
+      "companyUrl": "https://www.upwork.com/freelancers/~01cb7c7475c8571810"
+    },
+    {
+      "type": "work",
       "icon": "computer",
       "iconColor": "teal",
-      "title": "Full Stack Automation Developer",
+      "title": "Automation Systems Developer",
       "location": "Lahore, Pakistan",
       "period": "Present",
       "description": [
@@ -72,27 +132,6 @@
         "Collaboration and Communication"
       ],
       "company": "Postsiva.com"
-    },
-    {
-      "type": "work",
-      "icon": "work",
-      "iconColor": "blue",
-      "title": "Freelance Developer & Automation Expert",
-      "location": "Remote (Global Clients / Upwork / Fiverr)",
-      "period": "2023 - Present",
-      "description": [
-        "Architected and delivered custom software solutions, SaaS products, and high-converting marketing funnels for numerous international clients.",
-        "Integrated intelligent AI automations using n8n and GoHighLevel to overhaul client lead generation and cut down customer support workloads.",
-        "Developed highly responsive, beautiful frontend architectures using Next.js, React, and Tailwind CSS tailored closely to client expectations."
-      ],
-      "skills": [
-        "Next.js",
-        "Tailwind CSS",
-        "GoHighLevel",
-        "Automation Strategies",
-        "Client Communication"
-      ],
-      "company": "Freelance"
     },
     {
       "type": "education",

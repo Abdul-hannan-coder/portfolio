@@ -15,8 +15,8 @@ export default function Resume() {
   const workExperience = timeline.filter(item => item.type === "work");
   const education = timeline.filter(item => item.type === "education");
 
-  // Extract unique skills
-  const allSkills = Array.from(new Set(timeline.flatMap(item => item.skills)));
+  // Skills section shows the Technologies list, with its brand icons
+  const allSkills = portfolioData.technologies.map((t) => t.name);
 
   // Map to arbitrary percentages for layout consistency
   const skillPercentages = [95, 92, 90, 88, 85, 80];
@@ -44,7 +44,7 @@ export default function Resume() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-16 mb-12 md:mb-24">
+          <div className="flex flex-col gap-12 md:gap-16 mb-12 md:mb-24">
             {/* Experience Section */}
             <div>
               <div className="flex items-center gap-4 mb-10">
@@ -53,10 +53,9 @@ export default function Resume() {
                 </div>
                 <h2 className="font-headline text-3xl font-bold">Experience</h2>
               </div>
-              <div className="space-y-12">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 {workExperience.map((work, index) => (
-                  <div key={index} className="relative pl-8 border-l border-outline-variant/30 group">
-                    <div className={`absolute -left-[5px] top-1 w-2.5 h-2.5 rounded-full ring-4 ring-surface transition-colors ${index === 0 ? "bg-primary shadow-[0_0_12px_rgba(255,237,195,0.6)]" : "bg-outline-variant group-hover:bg-primary"}`}></div>
+                  <div key={index} className="group bg-surface-container-low p-5 sm:p-8 rounded-2xl ghost-border hover:bg-surface-container transition-all">
                     <div className="space-y-2">
                       <span className="font-label text-xs uppercase tracking-[0.2em] text-on-secondary-container">
                         {work.period}
@@ -65,14 +64,30 @@ export default function Resume() {
                         {work.title}
                       </h3>
                       {work.company && (
-                        <div className="font-headline text-primary font-semibold text-lg mt-1 mb-1">{work.company}</div>
+                        <div className="font-headline text-primary font-semibold text-lg mt-1 mb-1">
+                          {"companyUrl" in work && work.companyUrl ? (
+                            <a
+                              href={work.companyUrl as string}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="underline-offset-4 hover:underline"
+                            >
+                              {work.company}
+                            </a>
+                          ) : (
+                            work.company
+                          )}
+                        </div>
                       )}
                       <p className="font-label text-on-surface-variant/80 text-sm mb-4 border-l-2 border-primary/30 pl-3 py-1 bg-surface-container/30">{work.location}</p>
-                      <div className="text-on-surface-variant leading-relaxed text-sm space-y-2">
+                      <ul className="text-on-surface-variant leading-relaxed text-sm space-y-2">
                         {work.description.map((desc, i) => (
-                          <p key={i}>• {desc}</p>
+                          <li key={i} className="flex items-start gap-2.5">
+                            <span aria-hidden className="mt-[0.55em] size-1.5 shrink-0 rounded-full bg-primary/60"></span>
+                            <span className="min-w-0">{desc}</span>
+                          </li>
                         ))}
-                      </div>
+                      </ul>
                     </div>
                   </div>
                 ))}
@@ -87,7 +102,7 @@ export default function Resume() {
                 </div>
                 <h2 className="font-headline text-3xl font-bold">Education</h2>
               </div>
-              <div className="space-y-12">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 {education.map((edu, index) => (
                   <div key={index} className="bg-surface-container-low p-5 sm:p-8 rounded-2xl ghost-border hover:bg-surface-container transition-all">
                     <span className="font-label text-xs uppercase tracking-[0.2em] text-on-secondary-container block mb-3">
@@ -97,11 +112,14 @@ export default function Resume() {
                       {edu.title}
                     </h3>
                     <p className="font-label text-primary/80 text-sm mb-4">{edu.location}</p>
-                    <div className="text-on-surface-variant leading-relaxed text-sm space-y-2">
-                      {edu.description.map((desc, i) => (
-                        <p key={i}>• {desc}</p>
-                      ))}
-                    </div>
+                    <ul className="text-on-surface-variant leading-relaxed text-sm space-y-2">
+                        {edu.description.map((desc, i) => (
+                          <li key={i} className="flex items-start gap-2.5">
+                            <span aria-hidden className="mt-[0.55em] size-1.5 shrink-0 rounded-full bg-primary/60"></span>
+                            <span className="min-w-0">{desc}</span>
+                          </li>
+                        ))}
+                      </ul>
                   </div>
                 ))}
               </div>

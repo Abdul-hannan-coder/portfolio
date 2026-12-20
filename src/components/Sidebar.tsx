@@ -1,6 +1,5 @@
 "use client";
 
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import {
   Tooltip,
   TooltipArrow,
@@ -348,13 +347,7 @@ export default function Sidebar() {
 
       {/* Mobile top bar */}
       <header className="sticky top-0 z-40 flex h-14 items-center justify-between border-b border-border bg-background/80 px-4 backdrop-blur-xl lg:hidden">
-        <Link href="/" className="flex items-center gap-2.5">
-          <Avatar className="size-8 rounded-lg border">
-            <AvatarImage alt={personal.name.trim()} src={personal.profileImage} className="object-cover" />
-            <AvatarFallback className="rounded-lg text-xs font-semibold">
-              {personal.initials}
-            </AvatarFallback>
-          </Avatar>
+        <Link href="/" className="flex items-center">
           <span className="text-sm font-semibold">{personal.name.trim()}</span>
         </Link>
         <button

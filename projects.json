@@ -90,7 +90,8 @@
       "video": "<div style=\"position: relative; padding-bottom: 56.2500%; height: 0;\"><iframe style=\"position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;\" src=\"https://www.tella.tv/video/vid_cms92gwww00r904ihdkz8hrux/embed?b=1&title=1&a=1&loop=0&t=0&muted=0&wt=1&o=1\" allow=\"autoplay; fullscreen\" allowtransparency></iframe></div>",
       "liveUrl": "https://nelsonjsalon.com/",
       "domain": "nelsonjsalon.com",
-      "duration": "Live Setup"
+      "duration": "Live Setup",
+      "cardTitle": "Lead Intake System"
     },
     {
       "slug": "graywater-plumbing",
@@ -228,7 +229,8 @@
             "/Graywater-Plumbing/1st-step-funnel/WON_Lost.png"
           ]
         }
-      ]
+      ],
+      "cardTitle": "Lead Routing System"
     },
     {
       "slug": "gohighlevel-listcatcher-funnel",
@@ -277,7 +279,8 @@
       "video": "https://www.loom.com/embed/87ef3d2e66f84e7392f2003e10899358",
       "liveUrl": "https://listcatcher.com",
       "domain": "Gohighlevel Platform for Marketing Automation",
-      "duration": "March 15, 2025 - April 30, 2025"
+      "duration": "March 15, 2025 - April 30, 2025",
+      "cardTitle": "Two-Step Funnel System"
     },
     {
       "slug": "laptop-station-ai-assistant",
@@ -342,7 +345,8 @@
       "video": "https://www.youtube.com/embed/NpOtFcGaB_8?si=S0ByfLtmWEKBRqJy",
       "liveUrl": "https://laptopstation-chatbot.vercel.app/",
       "domain": "E-commerce & AI Automation",
-      "duration": "Live"
+      "duration": "Live",
+      "cardTitle": "AI Support & Sales System"
     },
     {
       "slug": "social-ai-automation",
@@ -390,7 +394,8 @@
       "video": "https://www.loom.com/embed/11bafce727ed479c956ffe914be0bb17",
       "liveUrl": "https://content-posting-bice.vercel.app/",
       "domain": "AI Powered Linkedin and X (Twitter) Content Automation System",
-      "duration": "March 15, 2025 - April 30, 2025"
+      "duration": "March 15, 2025 - April 30, 2025",
+      "cardTitle": "AI Social Content System"
     },
     {
       "slug": "sheeen-store-instagram-automation",
@@ -459,7 +464,8 @@
       ],
       "video": "https://www.loom.com/embed/1b996ae2dcb44d12b72c56ec25b174b7",
       "domain": "AI & E-commerce Automation",
-      "duration": "April 2026"
+      "duration": "April 2026",
+      "cardTitle": "Instagram Posting System"
     },
     {
       "slug": "innoclan-ai-marketing-architecture",
@@ -538,12 +544,12 @@
       "video": "<div style=\"position: relative; padding-bottom: 56.2500%; height: 0;\"><iframe style=\"position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;\" src=\"https://www.tella.tv/video/vid_cml46ik5903dc04jp0dl6b8o2/embed?b=1&title=1&a=1&loop=0&t=0&muted=0&wt=1&o=1\" allow=\"autoplay; fullscreen\" allowtransparency></iframe></div>",
       "liveUrl": "https://inno-calan.vercel.app/",
       "domain": "AI Marketing & Automation",
-      "duration": "Live"
+      "duration": "Live",
+      "cardTitle": "AI Newsletter System"
     }
-    
   ],
   "archivedItems": [
-     {
+    {
       "slug": "stop-losing-leads-hq",
       "platform": "Loveable & GHL Builder",
       "featured": true,
@@ -727,7 +733,7 @@
       "video": null,
       "liveUrl": "https://linkedin-ui-lemon.vercel.app/"
     },
-{
+    {
       "slug": "vantek-quote-management",
       "platform": "B2B",
       "featured": false,
@@ -804,9 +810,7 @@
       "liveUrl": null,
       "domain": "B2B Operations",
       "duration": "May 2026"
-    }
-
-    ,
+    },
     {
       "slug": "fronixtech-metaverse",
       "platform": "Metaverse",
