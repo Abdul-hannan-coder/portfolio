@@ -18,7 +18,7 @@ const sora = Sora({
 });
 
 const SITE_DESCRIPTION =
-  "Abdul Hannan is a GoHighLevel and AI automation developer in Lahore, Pakistan. I build CRM automations, sales funnels, lead pipelines and n8n workflows for businesses.";
+  "AI automation systems for med spas: lead capture, instant replies, booking, reminders and follow-up built with GoHighLevel, n8n and AI. By Abdul Hannan.";
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -36,10 +36,10 @@ const jsonLd = {
       name: "Abdul Hannan",
       url: "https://www.abdulhannan.dev",
       image: "https://www.abdulhannan.dev/abdul-hannan-portrait.png",
-      jobTitle: "GoHighLevel & AI Automation Developer",
+      jobTitle: "AI Automation System Expert",
       description: SITE_DESCRIPTION,
       address: { "@type": "PostalAddress", addressLocality: "Lahore", addressCountry: "PK" },
-      knowsAbout: ["GoHighLevel", "n8n", "Marketing automation", "CRM automation", "Next.js", "AI automation"],
+      knowsAbout: ["Med spa marketing automation", "GoHighLevel", "n8n", "CRM automation", "Lead generation automation", "AI automation", "Next.js"],
       sameAs: [
         "https://github.com/Abdul-hannan-coder",
         "https://www.linkedin.com/in/abdul-hannan-bhatti/",
@@ -52,24 +52,24 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://www.abdulhannan.dev'),
   alternates: { canonical: "./" },
   title: {
-    default: "Abdul Hannan | GoHighLevel & AI Automation Expert",
+    default: "Abdul Hannan | AI Automation System Expert for Med Spas",
     template: "%s | Abdul Hannan",
   },
   description: SITE_DESCRIPTION,
-  keywords: ["Abdul Hannan", "Full Stack Developer", "Automation Expert", "GoHighLevel Expert", "n8n", "Next.js", "React", "Tailwind CSS", "Marketing Funnels", "SaaS Developer"],
+  keywords: ["Abdul Hannan", "AI Automation System Expert", "Med Spa Automation", "GoHighLevel Expert", "n8n", "CRM Automation", "Lead Generation Automation", "Booking Automation"],
   authors: [{ name: "Abdul Hannan" }],
   creator: "Abdul Hannan",
   openGraph: {
     type: "website",
     locale: "en_US",
     url: "https://www.abdulhannan.dev",
-    title: "Abdul Hannan | GoHighLevel & AI Automation Expert",
+    title: "Abdul Hannan | AI Automation System Expert for Med Spas",
     description: SITE_DESCRIPTION,
     siteName: "Abdul Hannan Portfolio",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Abdul Hannan | GoHighLevel & AI Automation Expert",
+    title: "Abdul Hannan | AI Automation System Expert for Med Spas",
     description: SITE_DESCRIPTION,
   },
   robots: {

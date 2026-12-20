@@ -6,9 +6,9 @@ import portfolioData from "@/lib/portfolio-data";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About",
+  title: "About: AI Automation Systems for Med Spas",
   alternates: { canonical: "/about" },
-  description: "About Abdul Hannan, a GoHighLevel expert and AI automation developer in Lahore, Pakistan: experience, skills and the automation systems I build for clients.",
+  description: "About Abdul Hannan, an AI automation systems expert in Lahore with 2 years of experience building booking and follow-up systems for med spas.",
 };
 
 export default function About() {

@@ -5,9 +5,9 @@ import portfolioData from "@/lib/portfolio-data";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Resume & Experience",
+  title: "Resume: Automation Systems Experience",
   alternates: { canonical: "/resume" },
-  description: "View the technical arsenal and professional timeline of Abdul Hannan, including extensive automation work and freelance operations.",
+  description: "Resume of Abdul Hannan: 2 years building automation systems at AdsThatConverts, BuildDesk.ai and Postsiva, and as a freelancer on Upwork.",
 };
 
 export default function Resume() {
