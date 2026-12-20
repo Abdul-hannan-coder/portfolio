@@ -35,9 +35,27 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     };
   }
 
+  const description = project.cardDescription ?? project.description;
+  const path = `/projects/${project.slug}`;
+  const image = project.image?.[0];
+
   return {
     title: `${project.title} | Project Case Study`,
-    description: project.cardDescription ?? project.description,
+    description,
+    alternates: { canonical: path },
+    openGraph: {
+      title: project.title,
+      description,
+      url: path,
+      type: "article",
+      ...(image ? { images: [{ url: image, alt: project.title }] } : {}),
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: project.title,
+      description,
+      ...(image ? { images: [image] } : {}),
+    },
   };
 }
 

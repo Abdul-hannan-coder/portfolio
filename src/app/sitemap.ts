@@ -2,7 +2,7 @@ import { MetadataRoute } from 'next';
 import portfolioData from '@/lib/portfolio-data';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://abdulhannan.dev';
+  const baseUrl = 'https://www.abdulhannan.dev';
 
   // Base routes
   const routes = [

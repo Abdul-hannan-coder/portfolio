@@ -7,6 +7,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "About",
+  alternates: { canonical: "/about" },
   description: "Learn more about Abdul Hannan, my professional experience, skills, and the journey of building intelligent automation systems.",
 };
 

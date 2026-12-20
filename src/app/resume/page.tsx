@@ -7,6 +7,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Resume & Experience",
+  alternates: { canonical: "/resume" },
   description: "View the technical arsenal and professional timeline of Abdul Hannan, including extensive automation work and freelance operations.",
 };
 

@@ -7,6 +7,7 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: '/private/',
     },
-    sitemap: 'https://abdulhannan.dev/sitemap.xml',
+    sitemap: 'https://www.abdulhannan.dev/sitemap.xml',
+    host: 'https://www.abdulhannan.dev',
   };
 }
