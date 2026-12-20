@@ -21,11 +21,18 @@ export default function Home() {
       <section className="bg-surface-container-low rounded-xl p-6 lg:p-8 mb-8 relative overflow-hidden">
         <div className="relative z-10">
           <div className="max-w-2xl">
-            <h2 className="font-headline text-4xl lg:text-5xl font-bold tracking-tight mb-4 leading-tight">
-              AI Automation & <ShinyText text="Gohighlevel Expert" className="italic" />
-            </h2>
+            <h1 className="font-headline text-4xl lg:text-5xl font-bold tracking-tight mb-4 leading-tight">
+              GoHighLevel Expert & <ShinyText text="AI Automation Developer" className="italic" />
+            </h1>
             <p className="text-on-surface-variant font-label leading-relaxed">
               {personal.subtitle}
+            </p>
+            <p className="mt-4 font-label text-sm text-on-surface-variant">
+              Need GoHighLevel setup, n8n workflows or an AI assistant?{" "}
+              <Link href="/services" className="text-primary font-semibold underline underline-offset-4">
+                See my automation services
+              </Link>
+              .
             </p>
           </div>
         </div>

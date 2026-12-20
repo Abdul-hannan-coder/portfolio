@@ -8,7 +8,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "About",
   alternates: { canonical: "/about" },
-  description: "Learn more about Abdul Hannan, my professional experience, skills, and the journey of building intelligent automation systems.",
+  description: "About Abdul Hannan, a GoHighLevel expert and AI automation developer in Lahore, Pakistan: experience, skills and the automation systems I build for clients.",
 };
 
 export default function About() {
@@ -26,9 +26,9 @@ export default function About() {
         <section className="mb-24 relative">
           <div className="grid grid-cols-12 gap-8 items-start">
             <div className="col-span-12 lg:col-span-8">
-              <h2 className="font-headline text-4xl lg:text-6xl font-bold tracking-tighter mb-8 leading-tight lg:leading-none uppercase break-words">
+              <h1 className="font-headline text-4xl lg:text-6xl font-bold tracking-tighter mb-8 leading-tight lg:leading-none uppercase break-words">
                 {about.title} <ShinyText text={about.highlightedTitle} />.
-              </h2>
+              </h1>
               <div className="space-y-6 text-lg text-on-surface-variant leading-relaxed font-body">
                 {about.paragraphs.map((para: string, index: number) => (
                   <p key={index}>{para}</p>

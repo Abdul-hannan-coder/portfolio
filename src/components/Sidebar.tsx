@@ -70,7 +70,7 @@ export default function Sidebar() {
               src={personal.profileImage}
             />
           </div>
-          <h1 className="font-headline text-2xl font-bold text-on-surface mb-1">{personal.name.trim()}</h1>
+          <p className="font-headline text-2xl font-bold text-on-surface mb-1">{personal.name.trim()}</p>
           <p className="font-label text-xs font-medium text-on-surface-variant bg-surface-variant px-3 py-1 rounded-full mt-2">
             {personal.tagline}
           </p>
