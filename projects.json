@@ -38,6 +38,18 @@
       "featured": true,
       "rating": 5,
       "title": "NelsonJ Salon - GHL Lead Intake & Marketing Automation",
+      "caseStudy": {
+        "name": "NelsonJ Salon",
+        "focus": "Lead Intake",
+        "summary": "Salon staff get an SMS as soon as a new Meta lead comes in. Selected clients automatically receive a 20% coupon and reminders to use it.",
+        "role": "CRM automation developer",
+        "challenge": "The Beverly Hills team needed to follow up on ad inquiries quickly and manage a coupon giveaway without tracking each lead by hand.",
+        "work": [
+          "Connected Meta Instant Forms to GoHighLevel with webhooks that tag leads and create sales opportunities.",
+          "Set up email confirmations for clients and SMS alerts for salon staff.",
+          "Built the coupon workflow for selected leads, including reminders every two weeks."
+        ]
+      },
       "category": "GoHighLevel Setup & Automation",
       "date": "June 2026",
       "client": {
@@ -87,7 +99,7 @@
         "Coupon Management",
         "CRM & Pipeline Operations"
       ],
-      "video": "<div style=\"position: relative; padding-bottom: 56.2500%; height: 0;\"><iframe style=\"position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;\" src=\"https://www.tella.tv/video/vid_cms92gwww00r904ihdkz8hrux/embed?b=1&title=1&a=1&loop=0&t=0&muted=0&wt=1&o=1\" allow=\"autoplay; fullscreen\" allowtransparency></iframe></div>",
+      "video": "https://www.tella.tv/video/vid_cms92gwww00r904ihdkz8hrux/embed?b=1&title=1&a=1&loop=0&t=0&muted=0&wt=1&o=1",
       "liveUrl": "https://nelsonjsalon.com/",
       "domain": "nelsonjsalon.com",
       "duration": "Live Setup",
@@ -99,6 +111,18 @@
       "featured": true,
       "rating": 5,
       "title": "Graywater Plumbing - Multi-Funnel GHL Lead Generation & Routing System",
+      "caseStudy": {
+        "name": "Graywater Plumbing",
+        "focus": "Lead Routing",
+        "summary": "The plumbing team can manage three services in one CRM and see which ad brought in each inquiry, including phone calls.",
+        "role": "CRM and funnel developer",
+        "challenge": "Calls, ad forms, and website bookings arrived through different channels. The team needed to route each inquiry to the right service and keep its original source.",
+        "work": [
+          "Built three GoHighLevel funnels for bookings, tracked calls, and service requests.",
+          "Connected Meta forms and Google Ads call tracking with dynamic phone numbers and campaign tags.",
+          "Automated booking confirmations, missed appointment follow-ups, and staff alerts."
+        ]
+      },
       "category": "GoHighLevel Setup & Automation",
       "date": "Live System Setup",
       "client": {
@@ -166,7 +190,7 @@
         "SMS & Email Automation",
         "Pipeline Management"
       ],
-      "video": "<div style=\"position: relative; padding-bottom: 56.2500%; height: 0;\"><iframe style=\"position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;\" src=\"https://www.tella.tv/video/plumbing-client-lead-gen-system-walkthrough-6pvk/embed?b=1&title=1&a=1&loop=0&t=0&muted=0&wt=1&o=1\" allow=\"autoplay; fullscreen\" allowtransparency></iframe></div>",
+      "video": "https://www.tella.tv/video/plumbing-client-lead-gen-system-walkthrough-6pvk/embed?b=1&title=1&a=1&loop=0&t=0&muted=0&wt=1&o=1",
       "liveUrl": null,
       "domain": "graywaterplumbing.com.au",
       "duration": "Live System",
@@ -238,6 +262,18 @@
       "featured": false,
       "rating": 4.5,
       "title": "Listcatcher Two Step Funnel & Lead Management System",
+      "caseStudy": {
+        "name": "Listcatcher",
+        "focus": "Two-Step Funnel",
+        "summary": "Listcatcher can capture signups, follow up by email and SMS, and keep customers engaged in a members’ community.",
+        "role": "GoHighLevel developer",
+        "challenge": "The team needed a consistent way to follow up with people who arrived through webinars, paid ads, and content campaigns.",
+        "work": [
+          "Built a two-step signup funnel and connected submissions to GoHighLevel.",
+          "Created follow-up sequences that reflect how each person signed up.",
+          "Set up a community for customer resources, discussions, and feedback."
+        ]
+      },
       "category": "Gohighlevel Platform for Marketing Automation",
       "date": "March 15, 2025 - April 30, 2025",
       "client": {
@@ -288,6 +324,18 @@
       "featured": true,
       "rating": 5,
       "title": "Laptop Station AI Assistant",
+      "caseStudy": {
+        "name": "Laptop Station",
+        "focus": "AI Assistant",
+        "summary": "Shoppers can find an in-stock laptop within budget, get a checkout link, and track their order in the same conversation.",
+        "role": "AI integration developer",
+        "challenge": "Customers needed answers about specifications, price, and availability before buying. The assistant also had to handle order questions after checkout.",
+        "work": [
+          "Connected a conversational assistant to live Shopify inventory through the GraphQL API.",
+          "Generated cart links from the products and quantities a shopper chose.",
+          "Added order tracking, conversation history, and a fallback model for interrupted requests."
+        ]
+      },
       "category": "AI Customer Support & Sales",
       "date": "Live",
       "client": {
@@ -354,10 +402,23 @@
       "featured": false,
       "rating": 5,
       "title": "AI-Driven Social Content & Lead Generation System",
+      "caseStudy": {
+        "name": "LinkedIn & X",
+        "focus": "Content Automation",
+        "summary": "The team can research competitors, draft posts for LinkedIn and X, and create downloadable resources from one dashboard.",
+        "role": "Full-stack automation developer",
+        "challenge": "Writers needed a way to turn research into channel-specific posts and give interested readers a reason to share their contact details.",
+        "work": [
+          "Built the editing and research dashboard in Next.js and TypeScript.",
+          "Created n8n workflows to collect competitor posts and identify gaps in coverage.",
+          "Connected AI writing tools to generate posts, threads, and related checklists or templates."
+        ]
+      },
       "category": "AI Content Automation",
       "date": "March 15, 2025 - April 30, 2025",
       "client": {
         "name": "Private Client (France, Paris)",
+        "showFeedback": false,
         "feedback": "Excellent work! The funnel and community setup exceeded our expectations, and the automations have significantly improved our marketing efforts. Highly recommend!"
       },
       "tags": [
@@ -403,6 +464,18 @@
       "featured": true,
       "rating": 5,
       "title": "Automated Instagram Post Workflow",
+      "caseStudy": {
+        "name": "Sheeen.store",
+        "focus": "Instagram Posts",
+        "summary": "Sheeen.store publishes four Instagram posts a week directly from its Shopify catalog. The workflow handles product selection, images, captions, and scheduling.",
+        "role": "AI automation developer",
+        "challenge": "Each product post needed a new visual, consistent branding, and a caption. The team wanted to keep a regular schedule without preparing every post manually.",
+        "work": [
+          "Built an n8n workflow that selects Shopify products and prioritizes items that haven’t been featured.",
+          "Generated fashion images and captions in parallel, then applied the store’s branding.",
+          "Connected image storage and Instagram publishing so posts go live on schedule."
+        ]
+      },
       "category": "AI Content Automation",
       "date": "April 2026",
       "client": {
@@ -473,6 +546,18 @@
       "featured": true,
       "rating": 5,
       "title": "AI-Driven Marketing Architecture for Payroll Newsletter",
+      "caseStudy": {
+        "name": "Payroll Newsletter",
+        "focus": "AI Curation",
+        "summary": "Subscribers receive payroll news tailored to their roles. The editorial team can track what was sent and which stories readers opened.",
+        "role": "Full-stack automation developer",
+        "challenge": "The team had to review hundreds of sources, spot duplicate stories, and adapt international finance news for different groups of readers.",
+        "work": [
+          "Built n8n workflows to collect, filter, and tag articles in Supabase.",
+          "Added translation and AI summaries, then assembled the stories into responsive email templates.",
+          "Connected Brevo for segmented delivery and tracked opens, clicks, and unsubscribes."
+        ]
+      },
       "category": "AI Marketing Automation",
       "date": "Live",
       "client": {
@@ -541,7 +626,7 @@
         "Tag-based Segmentation",
         "Workflow Automation"
       ],
-      "video": "<div style=\"position: relative; padding-bottom: 56.2500%; height: 0;\"><iframe style=\"position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;\" src=\"https://www.tella.tv/video/vid_cml46ik5903dc04jp0dl6b8o2/embed?b=1&title=1&a=1&loop=0&t=0&muted=0&wt=1&o=1\" allow=\"autoplay; fullscreen\" allowtransparency></iframe></div>",
+      "video": "https://www.tella.tv/video/vid_cml46ik5903dc04jp0dl6b8o2/embed?b=1&title=1&a=1&loop=0&t=0&muted=0&wt=1&o=1",
       "liveUrl": "https://inno-calan.vercel.app/",
       "domain": "AI Marketing & Automation",
       "duration": "Live",
@@ -555,6 +640,18 @@
       "featured": true,
       "rating": 5,
       "title": "Stop Losing the Leads HQ - Lead Automation Funnel",
+      "caseStudy": {
+        "name": "Stop Losing Leads HQ",
+        "focus": "Lead Follow-up",
+        "role": "CRM automation developer",
+        "summary": "Sales staff can prioritize incoming leads and see how each opportunity moves through the pipeline.",
+        "challenge": "The business needed to qualify new inquiries and follow up consistently as the number of form submissions grew.",
+        "work": [
+          "Connected lead forms to the GoHighLevel pipeline.",
+          "Configured scoring and follow-up sequences based on the information each lead submitted.",
+          "Automated reporting on engagement and conversions."
+        ]
+      },
       "category": "Sales Automation & Lead Management Funnel",
       "date": "Live",
       "client": {
@@ -641,6 +738,18 @@
       "featured": true,
       "rating": 5,
       "title": "Facebook Postsiva",
+      "caseStudy": {
+        "name": "Facebook Postsiva",
+        "focus": "Post Scheduling",
+        "role": "Full-stack developer",
+        "summary": "Teams can draft Facebook posts, schedule multiple accounts from one calendar, and compare how different posts perform.",
+        "challenge": "Managing several client accounts meant keeping content, publishing schedules, and team permissions separate.",
+        "work": [
+          "Built a writing tool that uses each brand’s voice and audience to generate post options.",
+          "Added scheduling suggestions based on audience activity.",
+          "Developed a shared calendar with bulk scheduling, performance tracking, and role-based access."
+        ]
+      },
       "category": "SAAS Platform for Social Media Management",
       "date": "May 28, 2025- Feb 9, 2026",
       "client": {

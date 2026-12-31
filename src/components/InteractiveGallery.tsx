@@ -1,139 +1,180 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { Dialog } from "@base-ui/react/dialog";
+import { ArrowLeft, ArrowRight, Maximize2, X, ZoomIn, ZoomOut } from "lucide-react";
 import Image from "next/image";
-import { motion, AnimatePresence } from "framer-motion";
+import { useState, type ReactNode } from "react";
+import { cn } from "@/lib/utils";
+
+const control =
+  "inline-flex size-10 shrink-0 cursor-pointer items-center justify-center rounded-full border border-white/15 bg-white/5 text-white transition-colors hover:bg-white/15 focus-visible:outline-2 focus-visible:outline-primary";
+
+function MediaDialog({
+  title,
+  children,
+  controls,
+  onStep,
+}: {
+  title: string;
+  children: ReactNode;
+  controls?: ReactNode;
+  onStep?: (delta: number) => void;
+}) {
+  return (
+    <Dialog.Portal>
+      <Dialog.Backdrop className="fixed inset-0 z-50 bg-black/85 backdrop-blur-sm" />
+      <Dialog.Popup
+        className="fixed top-1/2 left-1/2 z-50 w-[94vw] max-w-6xl -translate-x-1/2 -translate-y-1/2 outline-none"
+        onKeyDown={(event) => {
+          if (!onStep) return;
+          if (event.key === "ArrowRight" || event.key === "ArrowLeft") {
+            event.preventDefault();
+            onStep(event.key === "ArrowRight" ? 1 : -1);
+          }
+        }}
+      >
+        <div className="mb-3 flex items-center gap-2">
+          <Dialog.Title
+            className={cn("mr-auto truncate text-sm font-semibold text-white", onStep && "max-sm:sr-only")}
+          >
+            {title}
+          </Dialog.Title>
+          {controls}
+          <Dialog.Close className={control} aria-label="Close preview">
+            <X size={18} />
+          </Dialog.Close>
+        </div>
+        {children}
+      </Dialog.Popup>
+    </Dialog.Portal>
+  );
+}
 
 interface InteractiveGalleryProps {
   images: string[];
   projectTitle: string;
+  cover?: boolean;
 }
 
-export default function InteractiveGallery({ images, projectTitle }: InteractiveGalleryProps) {
-  const [activeIdx, setActiveIdx] = useState<number | null>(null);
+export default function InteractiveGallery({
+  images: paths,
+  projectTitle,
+  cover = false,
+}: InteractiveGalleryProps) {
+  const [index, setIndex] = useState(0);
+  const [zoomed, setZoomed] = useState(false);
+  if (!paths.length) return null;
 
-  // Close modal on ESC key and navigate with arrow keys
-  useEffect(() => {
-    const handleKeyDown = (e: KeyboardEvent) => {
-      if (activeIdx === null) return;
-      if (e.key === "Escape") {
-        setActiveIdx(null);
-      } else if (e.key === "ArrowRight") {
-        setActiveIdx((activeIdx + 1) % images.length);
-      } else if (e.key === "ArrowLeft") {
-        setActiveIdx((activeIdx - 1 + images.length) % images.length);
-      }
-    };
-    window.addEventListener("keydown", handleKeyDown);
-    return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [activeIdx, images]);
-
-  if (!images || images.length === 0) return null;
+  // Next's image optimizer expects URL paths, including for filenames containing arrows.
+  const images = paths.map((path) => encodeURI(path));
+  const multiple = images.length > 1;
+  const step = (delta: number) => {
+    setZoomed(false);
+    setIndex((current) => (current + delta + images.length) % images.length);
+  };
+  const alt = cover ? `${projectTitle} cover` : `${projectTitle} screenshot ${index + 1}`;
+  const previous = (
+    <button type="button" className={control} onClick={() => step(-1)} aria-label="Previous image">
+      <ArrowLeft size={17} />
+    </button>
+  );
+  const next = (
+    <button type="button" className={control} onClick={() => step(1)} aria-label="Next image">
+      <ArrowRight size={17} />
+    </button>
+  );
 
   return (
-    <>
-      <div className="gallery-grid">
-        {images.map((imgSrc, i) => (
-          <div
-            key={i}
-            onClick={() => setActiveIdx(i)}
-            className="aspect-video overflow-hidden rounded-2xl border border-outline-variant/15 group cursor-pointer relative bg-surface-container-lowest hover:border-primary/30 transition-all duration-300"
-          >
+    <div className="@container min-w-0">
+      <Dialog.Root
+        onOpenChange={(open) => {
+          if (!open) setZoomed(false);
+        }}
+      >
+        <Dialog.Trigger
+          aria-label={`Expand ${alt}`}
+          className={cn(
+            "group relative block w-full cursor-zoom-in overflow-hidden bg-surface-container-lowest ring-1 ring-white/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary",
+            cover ? "rounded-[20px] shadow-2xl shadow-black/35" : "aspect-[1.95] rounded-xl",
+          )}
+        >
+          <Image
+            src={images[index]}
+            alt={alt}
+            width={1536}
+            height={1024}
+            priority={cover}
+            sizes={cover ? "(max-width: 768px) 100vw, 520px" : "(max-width: 1024px) 100vw, 976px"}
+            className={cn("w-full", cover ? "h-auto" : "h-full object-cover object-top")}
+          />
+          <span className="absolute right-3 bottom-3 grid size-9 place-items-center rounded-full border border-white/20 bg-black/60 text-white backdrop-blur-sm transition-transform group-hover:scale-110">
+            <Maximize2 size={15} />
+          </span>
+        </Dialog.Trigger>
+        <MediaDialog
+          title={projectTitle}
+          onStep={multiple ? step : undefined}
+          controls={
+            <>
+              {multiple && (
+                <>
+                  {previous}
+                  <span aria-live="polite" className="shrink-0 text-xs text-white tabular-nums">
+                    {index + 1} / {images.length}
+                  </span>
+                  {next}
+                </>
+              )}
+              <button
+                type="button"
+                className={cn(control, "max-sm:ml-auto")}
+                aria-label={zoomed ? "Zoom out" : "Zoom in"}
+                onClick={() => setZoomed(!zoomed)}
+              >
+                {zoomed ? <ZoomOut size={17} /> : <ZoomIn size={17} />}
+              </button>
+            </>
+          }
+        >
+          <div key={index} className="flex max-h-[78dvh] overflow-auto rounded-xl bg-black/30">
             <Image
-              src={imgSrc}
-              alt={`${projectTitle} Screenshot ${i + 1}`}
-              fill
-              sizes="(max-width: 768px) 100vw, 50vw"
-              className="object-cover object-top transition-transform duration-700 group-hover:scale-105"
+              src={images[index]}
+              alt={alt}
+              width={1920}
+              height={1080}
+              unoptimized
+              className={cn(
+                "mx-auto h-auto self-start",
+                zoomed ? "w-auto min-w-full max-w-none shrink-0" : "max-h-[78dvh] w-full object-contain",
+              )}
             />
-            {/* Zoom icon on Hover */}
-            <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-              <span className="material-symbols-outlined text-white text-3xl bg-primary/20 p-4 rounded-full backdrop-blur-sm scale-75 group-hover:scale-100 transition-transform duration-300">
-                zoom_in
-              </span>
-            </div>
           </div>
-        ))}
-      </div>
+        </MediaDialog>
+      </Dialog.Root>
 
-      {/* Lightbox / Popup Preview Modal */}
-      <AnimatePresence>
-        {activeIdx !== null && (
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            className="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-black/90 backdrop-blur-md p-4 md:p-8"
-            onClick={() => setActiveIdx(null)}
-          >
-            {/* Close Button */}
-            <button
-              onClick={() => setActiveIdx(null)}
-              className="absolute top-6 right-6 text-white/70 hover:text-white hover:bg-white/10 p-3 rounded-full transition-colors z-[110] flex items-center justify-center cursor-pointer"
-              aria-label="Close Preview"
-            >
-              <span className="material-symbols-outlined text-2xl md:text-3xl">close</span>
-            </button>
-
-            {/* Navigation Arrows */}
-            {images.length > 1 && (
-              <>
-                <button
-                  onClick={(e) => {
-                    e.stopPropagation();
-                    setActiveIdx((activeIdx - 1 + images.length) % images.length);
-                  }}
-                  className="absolute left-4 md:left-8 top-1/2 -translate-y-1/2 bg-white/5 hover:bg-white/10 text-white/70 hover:text-white p-3 rounded-full transition-colors z-[110] flex items-center justify-center cursor-pointer"
-                  aria-label="Previous Image"
-                >
-                  <span className="material-symbols-outlined text-2xl md:text-3xl">arrow_back_ios_new</span>
-                </button>
-                <button
-                  onClick={(e) => {
-                    e.stopPropagation();
-                    setActiveIdx((activeIdx + 1) % images.length);
-                  }}
-                  className="absolute right-4 md:right-8 top-1/2 -translate-y-1/2 bg-white/5 hover:bg-white/10 text-white/70 hover:text-white p-3 rounded-full transition-colors z-[110] flex items-center justify-center cursor-pointer"
-                  aria-label="Next Image"
-                >
-                  <span className="material-symbols-outlined text-2xl md:text-3xl">arrow_forward_ios</span>
-                </button>
-              </>
-            )}
-
-            {/* Main Preview Container */}
-            <motion.div
-              initial={{ scale: 0.95, y: 10 }}
-              animate={{ scale: 1, y: 0 }}
-              exit={{ scale: 0.95, y: 10 }}
-              transition={{ type: "spring", damping: 25, stiffness: 260 }}
-              className="relative max-w-5xl w-full h-[70vh] md:h-[80vh] flex flex-col items-center justify-center"
-              onClick={(e) => e.stopPropagation()}
-            >
-              <div className="relative w-full h-full rounded-2xl overflow-hidden shadow-2xl border border-white/10 bg-surface-container-lowest">
-                <Image
-                  src={images[activeIdx]}
-                  alt={`${projectTitle} Screenshot Preview`}
-                  fill
-                  sizes="100vw"
-                  className="object-contain"
-                  priority
-                />
-              </div>
-
-              {/* Counter and Title */}
-              <div className="mt-4 flex flex-col items-center gap-1 text-center">
-                <p className="text-sm font-bold text-on-surface tracking-wide">
-                  {projectTitle}
-                </p>
-                <p className="text-xs font-label text-white/40">
-                  {activeIdx + 1} of {images.length}
-                </p>
-              </div>
-            </motion.div>
-          </motion.div>
-        )}
-      </AnimatePresence>
-    </>
+      {multiple && (
+        <div className="mt-3 flex items-center justify-between gap-3">
+          {previous}
+          <span aria-live="polite" className="text-xs font-medium text-stone-300 tabular-nums @xl:sr-only">
+            Screenshot {index + 1} of {images.length}
+          </span>
+          <div className="hidden min-w-0 justify-center gap-2 @xl:flex">
+            {images.map((src, i) => (
+              <button
+                key={src}
+                type="button"
+                aria-label={`Show screenshot ${i + 1}`}
+                aria-pressed={index === i}
+                onClick={() => setIndex(i)}
+                className="relative aspect-video w-16 cursor-pointer overflow-hidden rounded-md opacity-55 ring-primary ring-offset-2 ring-offset-surface transition-opacity hover:opacity-100 aria-pressed:opacity-100 aria-pressed:ring-2"
+              >
+                <Image src={src} alt="" fill sizes="64px" className="object-cover object-top" />
+              </button>
+            ))}
+          </div>
+          {next}
+        </div>
+      )}
+    </div>
   );
 }
