@@ -64,7 +64,7 @@ export function NotchedProjectCard({
     >
       <div className="relative">
         {/* the cover */}
-        <div className={cn("relative overflow-hidden rounded-[28px] bg-surface-container", aspect)}>
+        <div className={cn("@container relative overflow-hidden rounded-[28px] bg-surface-container", aspect)}>
           <Image
             fill
             priority={priority}
@@ -75,8 +75,8 @@ export function NotchedProjectCard({
             className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.04]"
           />
           {badge && (
-            <div className="pointer-events-none absolute inset-x-0 top-0 flex justify-center pt-4">
-              <span className="rounded-full border border-white/40 bg-black/30 px-2.5 py-1 text-[11px] font-medium text-white backdrop-blur-md">
+            <div className="pointer-events-none absolute inset-x-0 top-0 flex justify-center pt-4 @max-sm:pt-1">
+              <span className="rounded-full border border-white/40 bg-black/30 px-2.5 py-1 text-[11px] font-medium text-white backdrop-blur-md @max-sm:px-2 @max-sm:py-0.5 @max-sm:text-[10px]/3">
                 {badge}
               </span>
             </div>
