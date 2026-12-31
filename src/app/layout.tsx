@@ -17,9 +17,8 @@ const sora = Sora({
   display: "block",
 });
 
-const SITE_TITLE = "Abdul Hannan | GoHighLevel and n8n Developer";
 const SITE_DESCRIPTION =
-  "Abdul Hannan builds booking systems for med spas and clinics. See demos of GoHighLevel and n8n workflows for new enquiries, appointment reminders and follow-up.";
+  "AI automation systems for med spas: lead capture, instant replies, booking, reminders and follow-up built with GoHighLevel, n8n and AI. By Abdul Hannan.";
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -37,53 +36,40 @@ const jsonLd = {
       name: "Abdul Hannan",
       url: "https://www.abdulhannan.dev",
       image: "https://www.abdulhannan.dev/abdul-hannan-portrait.png",
-      jobTitle: "Automation developer",
+      jobTitle: "AI Automation System Expert",
       description: SITE_DESCRIPTION,
       address: { "@type": "PostalAddress", addressLocality: "Lahore", addressCountry: "PK" },
-      knowsAbout: [
-        "Med spa marketing automation",
-        "GoHighLevel",
-        "n8n",
-        "CRM automation",
-        "Lead generation automation",
-        "AI automation",
-        "Next.js",
+      knowsAbout: ["Med spa marketing automation", "GoHighLevel", "n8n", "CRM automation", "Lead generation automation", "AI automation", "Next.js"],
+      sameAs: [
+        "https://github.com/Abdul-hannan-coder",
+        "https://www.linkedin.com/in/abdul-hannan-bhatti/",
       ],
-      sameAs: ["https://github.com/Abdul-hannan-coder", "https://www.linkedin.com/in/abdul-hannan-bhatti/"],
     },
   ],
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.abdulhannan.dev"),
+  metadataBase: new URL('https://www.abdulhannan.dev'),
   alternates: { canonical: "./" },
   title: {
-    default: SITE_TITLE,
+    default: "Abdul Hannan | AI Automation System Expert for Med Spas",
     template: "%s | Abdul Hannan",
   },
   description: SITE_DESCRIPTION,
-  keywords: [
-    "Abdul Hannan",
-    "Med Spa Automation",
-    "GoHighLevel",
-    "n8n",
-    "CRM Automation",
-    "Lead Generation Automation",
-    "Booking Automation",
-  ],
+  keywords: ["Abdul Hannan", "AI Automation System Expert", "Med Spa Automation", "GoHighLevel Expert", "n8n", "CRM Automation", "Lead Generation Automation", "Booking Automation"],
   authors: [{ name: "Abdul Hannan" }],
   creator: "Abdul Hannan",
   openGraph: {
     type: "website",
     locale: "en_US",
     url: "https://www.abdulhannan.dev",
-    title: SITE_TITLE,
+    title: "Abdul Hannan | AI Automation System Expert for Med Spas",
     description: SITE_DESCRIPTION,
     siteName: "Abdul Hannan Portfolio",
   },
   twitter: {
     card: "summary_large_image",
-    title: SITE_TITLE,
+    title: "Abdul Hannan | AI Automation System Expert for Med Spas",
     description: SITE_DESCRIPTION,
   },
   robots: {
@@ -92,9 +78,9 @@ export const metadata: Metadata = {
     googleBot: {
       index: true,
       follow: true,
-      "max-video-preview": -1,
-      "max-image-preview": "large",
-      "max-snippet": -1,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
     },
   },
 };
@@ -114,7 +100,13 @@ export default function RootLayout({
               "try{if(localStorage.getItem('sidebar')==='collapsed')document.documentElement.dataset.sidebar='collapsed'}catch(e){}",
           }}
         />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet"/>
       </head>
       <body
         suppressHydrationWarning

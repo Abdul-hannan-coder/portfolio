@@ -64,9 +64,7 @@ export function NotchedProjectCard({
     >
       <div className="relative">
         {/* the cover */}
-        <div
-          className={cn("@container relative overflow-hidden rounded-[28px] bg-surface-container", aspect)}
-        >
+        <div className={cn("@container relative overflow-hidden rounded-[28px] bg-surface-container", aspect)}>
           <Image
             fill
             priority={priority}
@@ -119,12 +117,21 @@ export function NotchedProjectCard({
         </span>
       </div>
 
-      <h3 className="mt-5 font-headline text-xl font-bold tracking-tight text-on-surface line-clamp-2">
-        {title}
-      </h3>
-      {description && <p className="mt-2 text-sm leading-relaxed text-on-surface-variant">{description}</p>}
+      <h3 className="mt-5 font-headline text-xl font-bold tracking-tight text-on-surface line-clamp-2">{title}</h3>
+      {description && (
+        <p className="mt-2 text-sm leading-relaxed text-on-surface-variant line-clamp-3">{description}</p>
+      )}
       {tags.length > 0 && (
-        <p className="mt-3 text-xs leading-relaxed text-muted-foreground">{tags.join(" · ")}</p>
+        <ul className="mt-4 flex flex-wrap gap-2">
+          {tags.map((t, i) => (
+            <li
+              key={`${t}-${i}`}
+              className="rounded-md bg-surface-container-high px-2 py-1 text-[10px] font-semibold uppercase tracking-wider text-on-surface-variant"
+            >
+              {t}
+            </li>
+          ))}
+        </ul>
       )}
     </Link>
   );

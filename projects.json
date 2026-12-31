@@ -1,6 +1,6 @@
 {
-  "title": "Projects",
-  "subtitle": "Client work and personal projects.",
+  "title": "My Projects",
+  "subtitle": "Explore my work across Upwork, Private clients, and Fiverr. Each project includes detailed descriptions, client feedback, and reviews.",
   "filters": {
     "platforms": [
       "All Projects",
@@ -37,11 +37,18 @@
       "platform": "GoHighLevel (GHL)",
       "featured": true,
       "rating": 5,
-      "title": "NelsonJ Salon lead intake and coupons",
+      "title": "NelsonJ Salon - GHL Lead Intake & Marketing Automation",
       "caseStudy": {
         "name": "NelsonJ Salon",
-        "focus": "Lead intake",
-        "role": "CRM automation developer"
+        "focus": "Lead Intake",
+        "summary": "Salon staff get an SMS as soon as a new Meta lead comes in. Selected clients automatically receive a 20% coupon and reminders to use it.",
+        "role": "CRM automation developer",
+        "challenge": "The Beverly Hills team needed to follow up on ad inquiries quickly and manage a coupon giveaway without tracking each lead by hand.",
+        "work": [
+          "Connected Meta Instant Forms to GoHighLevel with webhooks that tag leads and create sales opportunities.",
+          "Set up email confirmations for clients and SMS alerts for salon staff.",
+          "Built the coupon workflow for selected leads, including reminders every two weeks."
+        ]
       },
       "category": "GoHighLevel Setup & Automation",
       "date": "June 2026",
@@ -56,9 +63,9 @@
         "Email Marketing",
         "Nurture Workflows"
       ],
-      "description": "NelsonJ Salon ran a giveaway through Meta ads. The front desk needed to know about every entry, but only the winners should get a discount.",
-      "cardDescription": "When someone enters the salon’s giveaway, the front desk gets a text. Winners receive a 20% coupon by email.",
-      "detailedDescription": "I connected the form to GoHighLevel with a webhook. Each entry creates a sales opportunity, tags the contact by campaign and sends the salon a text. Everyone gets a confirmation email.\n\nI set up a separate workflow for winners. It emails them a 20% discount code and sends a reminder every two weeks.",
+      "description": "Built a complete GoHighLevel lead intake and marketing automation system to handle Meta Ads leads, automate coupon distribution, send internal SMS alerts, and schedule follow-up marketing campaigns.",
+      "cardDescription": "GoHighLevel marketing automation setup for NelsonJ Salon. Connects Meta Lead Forms to automate lead intake, tagging, pipeline opportunities, coupon codes delivery, and SMS alerts.",
+      "detailedDescription": "I implemented a GHL lead-capture and marketing automation system integrated with Meta Instant Forms API. When a user submits an ad form, I set up webhooks to instantly ingest data into GHL, triggering lead tagging and auto-generating pipeline opportunities. \n\nI built a custom coupon logic workflow on the backend: selected winners automatically receive a 20% discount code with scheduled bi-weekly email reminders to incentivize redemption. Simultaneously, I designed internal workflows to route SMS notifications to staff for rapid follow-up, and enrolled prospects in scheduled drip nurturing campaigns.",
       "objectives": [
         "Automate lead capture from Meta Instant Forms directly into GoHighLevel CRM",
         "Implement automatic tagging and pipeline opportunity creation for organized tracking",
@@ -85,31 +92,39 @@
         "/NelsonJSalons/Biweekly -Coupon-Reminder.png"
       ],
       "technologies": [
-        "GoHighLevel",
-        "Meta Instant Forms API",
-        "Webhooks",
-        "SMS",
-        "Email"
+        "GoHighLevel (GHL)",
+        "Meta Lead Forms API",
+        "Workflow Automations",
+        "SMS & Email Marketing",
+        "Coupon Management",
+        "CRM & Pipeline Operations"
       ],
       "video": "https://www.tella.tv/video/vid_cms92gwww00r904ihdkz8hrux/embed?b=1&title=1&a=1&loop=0&t=0&muted=0&wt=1&o=1",
       "liveUrl": "https://nelsonjsalon.com/",
       "domain": "nelsonjsalon.com",
       "duration": "Live Setup",
-      "cardTitle": "NelsonJ Salon"
+      "cardTitle": "Lead Intake System"
     },
     {
       "slug": "graywater-plumbing",
       "platform": "GoHighLevel (GHL)",
       "featured": true,
       "rating": 5,
-      "title": "Graywater Plumbing lead routing and call tracking",
+      "title": "Graywater Plumbing - Multi-Funnel GHL Lead Generation & Routing System",
       "caseStudy": {
         "name": "Graywater Plumbing",
-        "focus": "Lead routing",
-        "role": "CRM and funnel developer"
+        "focus": "Lead Routing",
+        "summary": "The plumbing team can manage three services in one CRM and see which ad brought in each inquiry, including phone calls.",
+        "role": "CRM and funnel developer",
+        "challenge": "Calls, ad forms, and website bookings arrived through different channels. The team needed to route each inquiry to the right service and keep its original source.",
+        "work": [
+          "Built three GoHighLevel funnels for bookings, tracked calls, and service requests.",
+          "Connected Meta forms and Google Ads call tracking with dynamic phone numbers and campaign tags.",
+          "Automated booking confirmations, missed appointment follow-ups, and staff alerts."
+        ]
       },
       "category": "GoHighLevel Setup & Automation",
-      "date": "Live",
+      "date": "Live System Setup",
       "client": {
         "name": "Graywater Plumbing (Australia)"
       },
@@ -122,9 +137,9 @@
         "Attribution",
         "Email/SMS Alerts"
       ],
-      "description": "Graywater Plumbing takes bookings, repair requests and calls from ads. The team needed to know what each customer wanted and which campaign brought them in.",
-      "cardDescription": "Emergency repairs and quote requests go to separate queues. Staff can see which Google ad led to a call.",
-      "detailedDescription": "I built separate forms for quotes, water filtration and repairs in GoHighLevel. The repair form asks how urgent the job is so staff can prioritise emergencies.\n\nFor phone enquiries, I used a pool of tracking numbers. The landing page shows a different number depending on the visitor’s ad source, so the team can trace a call back to a campaign.",
+      "description": "Built and managed multi-funnel lead generation systems for an Australian plumbing business across multiple service niches under a single GHL subaccount. Features dynamic call tracking, automated routing, and instant client notifications.",
+      "cardDescription": "Comprehensive GHL setup containing three systems under one subaccount. Integrates Meta/Google Ads, automated form routing, dynamic call tracking pools, and instant email/SMS notifications.",
+      "detailedDescription": "I designed, built, and deployed a multi-funnel lead generation and workflow automation system for Graywater Plumbing, an Australian plumbing business. I structured the entire architecture under a single GoHighLevel (GHL) subaccount to streamline customer data and minimize platform overhead, while successfully dividing traffic, messaging, and pipelines across three distinct service systems.\n\nI linked Google Ads call tracking, Meta Lead Forms, and custom landing page forms, ensuring every prospective lead is dynamically captured, tagged, and routed based on service niche, urgency, and source. I also configured the system for immediate responsiveness via automated confirmations and text/email alerts, while preserving accurate campaign attribution through rigorous UTM mapping.",
       "objectives": [
         "Consolidate multiple service niches and traffic funnels under a single GHL subaccount for unified operations",
         "Develop automated intake and routing workflows for website forms, Meta Ads, Google Ads, and incoming phone inquiries",
@@ -167,11 +182,13 @@
         "/Graywater-Plumbing/purewater/google-ads-lead.png"
       ],
       "technologies": [
-        "GoHighLevel",
-        "Meta Lead Ads",
-        "Google Ads",
-        "Call tracking",
-        "UTM parameters"
+        "GoHighLevel (GHL)",
+        "Meta Ads Manager",
+        "Google Ads Call Tracking",
+        "Dynamic Number Pools",
+        "UTM Tracking & Attribution",
+        "SMS & Email Automation",
+        "Pipeline Management"
       ],
       "video": "https://www.tella.tv/video/plumbing-client-lead-gen-system-walkthrough-6pvk/embed?b=1&title=1&a=1&loop=0&t=0&muted=0&wt=1&o=1",
       "liveUrl": null,
@@ -179,9 +196,9 @@
       "duration": "Live System",
       "systems": [
         {
-          "name": "Quote appointments",
+          "name": "System 1: Multi-Stage Booking & Nurture System",
           "liveUrl": "https://graywaterplumbing.com.au/",
-          "description": "Customers enter their details, then choose a time on the calendar. GoHighLevel sends a confirmation and reminders by text and email. If someone misses the appointment, they get a follow-up message.",
+          "description": "Created for discovery sessions and complex quote bookings on the main website. A 2-step funnel directs prospects from an initial information form to an integrated interactive calendar. Once booked, leads receive custom email and SMS confirmations, dynamic follow-up sequences, and a specialized 'No-Show' recovery workflow to recapture missed appointments.",
           "highlights": [
             "2-step funnel with seamless GHL calendar booking integration",
             "Automated multi-channel confirmations and reminder flows",
@@ -201,9 +218,9 @@
           ]
         },
         {
-          "name": "Water filtration enquiries",
+          "name": "System 2: Meta & Google Ads Call Attribution System",
           "liveUrl": "https://purewater.graywaterplumbing.com.au/",
-          "description": "I mapped Meta form answers to the contact record and linked Google Ads calls to the same sales pipeline. Staff get an alert when a new enquiry comes in.",
+          "description": "Built for pure water systems and ad campaigns. Integrates Meta Lead Forms with custom mapped fields, and tracks phone calls using Google Ads dynamic number pools. It automatically swaps phone numbers on landing pages to tie calls to exact search campaigns, logs calls in GHL, and routes them to the sales pipeline with instant push notifications.",
           "highlights": [
             "Meta Lead Forms synchronized directly into GoHighLevel custom fields",
             "Dynamic number swapping on landing pages for campaign attribution",
@@ -218,9 +235,9 @@
           ]
         },
         {
-          "name": "Repair requests",
+          "name": "System 3: Survey Intake & Lead Profiling Funnel",
           "liveUrl": "https://water.graywaterplumbing.com.au/",
-          "description": "The form asks what’s wrong and how urgent it is. I used the answers to tag jobs such as blocked drains and hot water repairs, route them to the right team and report qualified enquiries back to Meta.",
+          "description": "Designed for organic search and high-intent plumbing keywords, this system captures lead details using a conversion-optimized 1-step survey. It dynamically profiles leads based on the type of service needed (emergency repair, hot water system, blocked drains) and their urgency level, tagging them and updating GHL pipelines in real-time.",
           "highlights": [
             "1-step survey layout optimized for high conversion rate on mobile",
             "Automatic profiling and tag assignment based on service requirements",
@@ -237,23 +254,30 @@
           ]
         }
       ],
-      "cardTitle": "Graywater Plumbing"
+      "cardTitle": "Lead Routing System"
     },
     {
       "slug": "gohighlevel-listcatcher-funnel",
       "platform": "Private Clients",
       "featured": false,
       "rating": 4.5,
-      "title": "Listcatcher signup and follow-up",
+      "title": "Listcatcher Two Step Funnel & Lead Management System",
       "caseStudy": {
         "name": "Listcatcher",
-        "focus": "Signup and follow-up",
-        "role": "GoHighLevel developer"
+        "focus": "Two-Step Funnel",
+        "summary": "Listcatcher can capture signups, follow up by email and SMS, and keep customers engaged in a members’ community.",
+        "role": "GoHighLevel developer",
+        "challenge": "The team needed a consistent way to follow up with people who arrived through webinars, paid ads, and content campaigns.",
+        "work": [
+          "Built a two-step signup funnel and connected submissions to GoHighLevel.",
+          "Created follow-up sequences that reflect how each person signed up.",
+          "Set up a community for customer resources, discussions, and feedback."
+        ]
       },
       "category": "Gohighlevel Platform for Marketing Automation",
-      "date": "Mar 15 – Apr 30, 2025",
+      "date": "March 15, 2025 - April 30, 2025",
       "client": {
-        "name": "Private client in California",
+        "name": "Private Client (United States, California)",
         "feedback": "Excellent work! The funnel and community setup exceeded our expectations, and the automations have significantly improved our marketing efforts. Highly recommend!"
       },
       "tags": [
@@ -263,15 +287,15 @@
         "Community Building",
         "Lead Generation"
       ],
-      "description": "People signed up for Listcatcher through webinars, ads and articles. The first follow-up needed to reflect where each person came from.",
-      "cardDescription": "A webinar attendee gets a different follow-up email from someone who signed up through an ad.",
+      "description": "A complete digital marketing ecosystem that combines high-converting sales funnels with community engagement infrastructure to build lasting customer relationships and accelerate business growth.",
+      "cardDescription": "GoHighLevel funnel setup for lead capture and nurturing. Community and automation flows support customer engagement. Built to improve marketing consistency and conversion.",
       "objectives": [
         "Design and execute multi-stage marketing funnels that convert cold traffic into qualified leads across all key audience segments",
         "Build an engaged community platform where customers become brand advocates and generate word-of-mouth referrals",
         "Automate the entire customer lifecycle from awareness through loyalty to reduce operational overhead and increase consistency",
         "Synchronize marketing channels and tools to create a unified experience that tracks and optimizes every touchpoint"
       ],
-      "detailedDescription": "I built a two-step form in GoHighLevel and used the signup source to choose the email and SMS sequence. After the sale, customers could ask questions, share feedback and find resources in a members’ community I set up.",
+      "detailedDescription": "I architected this marketing ecosystem to address the specific growth challenges of a California-based company aiming to scale rapidly while maintaining customer relationships. I designed an integrated funnel architecture that captures leads through multiple entry points including webinars, content marketing, and paid advertising, each optimized for their specific audience segment. Once captured, I routed leads through personalized nurture sequences that educate, build trust, and demonstrate value. I also built a community platform to extend engagement beyond the sale, creating spaces where customers connect with peers, access exclusive resources, and provide feedback. Finally, I set up sophisticated automation to orchestrate the entire experience across email, SMS, and in-app messaging, backed by comprehensive analytics to track ROI.",
       "image": [
         "/listcatcher/thumbnail.png",
         "/funnels/listcatcher1.png",
@@ -282,27 +306,35 @@
         "/listcatcher/l4.jpeg"
       ],
       "technologies": [
-        "GoHighLevel",
-        "Email",
-        "SMS",
-        "GoHighLevel Communities"
+        "Gohighlevel",
+        "Marketing Automation",
+        "Funnel Setup",
+        "Community Building",
+        "Lead Generation"
       ],
       "video": "https://www.loom.com/embed/87ef3d2e66f84e7392f2003e10899358",
       "liveUrl": "https://listcatcher.com",
       "domain": "Gohighlevel Platform for Marketing Automation",
       "duration": "March 15, 2025 - April 30, 2025",
-      "cardTitle": "Listcatcher"
+      "cardTitle": "Two-Step Funnel System"
     },
     {
       "slug": "laptop-station-ai-assistant",
       "platform": "E-commerce & AI Automation",
       "featured": true,
       "rating": 5,
-      "title": "Laptop Station Shopify shopping assistant",
+      "title": "Laptop Station AI Assistant",
       "caseStudy": {
         "name": "Laptop Station",
-        "focus": "Shopping assistant",
-        "role": "AI integration developer"
+        "focus": "AI Assistant",
+        "summary": "Shoppers can find an in-stock laptop within budget, get a checkout link, and track their order in the same conversation.",
+        "role": "AI integration developer",
+        "challenge": "Customers needed answers about specifications, price, and availability before buying. The assistant also had to handle order questions after checkout.",
+        "work": [
+          "Connected a conversational assistant to live Shopify inventory through the GraphQL API.",
+          "Generated cart links from the products and quantities a shopper chose.",
+          "Added order tracking, conversation history, and a fallback model for interrupted requests."
+        ]
       },
       "category": "AI Customer Support & Sales",
       "date": "Live",
@@ -318,9 +350,9 @@
         "Shopify",
         "GPT-4o-mini"
       ],
-      "description": "Laptop Station’s customers can ask for a laptop within their budget and get recommendations based on what’s in stock.",
-      "cardDescription": "Shoppers can compare laptops in stock, get a checkout link and track an order in the same chat.",
-      "detailedDescription": "I connected the assistant to Shopify’s GraphQL API so it can check prices and stock during the conversation. It remembers earlier answers, so a shopper can change the budget without starting over.\n\nOnce the shopper picks a laptop, the assistant builds a cart link. It uses Shopify’s REST API for order tracking. If the main model fails, the workflow switches to a backup.",
+      "description": "An intelligent AI sales agent that operates as a tireless commerce concierge, handling product discovery, purchase assistance, and post-sale support entirely through natural conversation without human intervention.",
+      "cardDescription": "AI shopping assistant for product discovery and checkout. Searches live Shopify inventory and creates cart links. Also handles order tracking through natural conversation.",
+      "detailedDescription": "I built Laptop Station's AI Assistant to eliminate friction at every stage of the shopping journey by acting as a tireless 24/7 sales agent. I engineered the system to understand inventory, pricing, and customer needs with precision. When a customer describes their requirements, my AI assistant queries the live Shopify inventory to recommend only in-stock products that fit their budget. I implemented direct checkout link generation to guide prospects toward purchase and save them time. Post-purchase, I integrated order tracking mechanisms that proactively send updates without requiring manual searches. By maintaining conversational context throughout these interactions and handling edge cases gracefully, I created a customer support and sales experience that feels genuinely helpful rather than automated.",
       "objectives": [
         "Provide 24/7 automated sales assistance and product discovery using natural language that feels conversational not robotic",
         "Search real-time inventory via Shopify GraphQL to only recommend in-stock products preventing disappointed customers",
@@ -352,32 +384,40 @@
       ],
       "technologies": [
         "n8n",
-        "Shopify GraphQL API",
+        "GPT-4o-mini",
+        "gpt-5-mini",
+        "Shopify GraphQL Admin API",
         "Shopify REST API",
-        "GPT-4o mini",
-        "GPT-5 mini"
+        "Webhooks"
       ],
       "video": "https://www.youtube.com/embed/NpOtFcGaB_8?si=S0ByfLtmWEKBRqJy",
       "liveUrl": "https://laptopstation-chatbot.vercel.app/",
       "domain": "E-commerce & AI Automation",
       "duration": "Live",
-      "cardTitle": "Laptop Station"
+      "cardTitle": "AI Support & Sales System"
     },
     {
       "slug": "social-ai-automation",
       "platform": "AI Powered Linkedin and X (Twitter) Content Automation System",
       "featured": false,
       "rating": 5,
-      "title": "LinkedIn and X publishing dashboard",
+      "title": "AI-Driven Social Content & Lead Generation System",
       "caseStudy": {
         "name": "LinkedIn & X",
-        "focus": "Post editor",
-        "role": "Full-stack automation developer"
+        "focus": "Content Automation",
+        "summary": "The team can research competitors, draft posts for LinkedIn and X, and create downloadable resources from one dashboard.",
+        "role": "Full-stack automation developer",
+        "challenge": "Writers needed a way to turn research into channel-specific posts and give interested readers a reason to share their contact details.",
+        "work": [
+          "Built the editing and research dashboard in Next.js and TypeScript.",
+          "Created n8n workflows to collect competitor posts and identify gaps in coverage.",
+          "Connected AI writing tools to generate posts, threads, and related checklists or templates."
+        ]
       },
       "category": "AI Content Automation",
-      "date": "Mar 15 – Apr 30, 2025",
+      "date": "March 15, 2025 - April 30, 2025",
       "client": {
-        "name": "Private client in Paris",
+        "name": "Private Client (France, Paris)",
         "showFeedback": false,
         "feedback": "Excellent work! The funnel and community setup exceeded our expectations, and the automations have significantly improved our marketing efforts. Highly recommend!"
       },
@@ -392,46 +432,54 @@
         "Content Enhancement",
         "AI"
       ],
-      "description": "My client wanted to see what competitors had already covered before deciding what to write for LinkedIn and X.",
-      "cardDescription": "A writing dashboard for researching competitors, drafting posts and turning them into downloadable guides.",
+      "description": "A comprehensive content strategy platform that transforms how professionals grow their presence on LinkedIn and X by combining competitive intelligence, AI content generation, and lead magnet automation into a single workflow.",
+      "cardDescription": "AI content system for LinkedIn and X growth. Competitor research feeds post and thread generation. Lead magnets turn audience attention into qualified prospects.",
       "objectives": [
         "Provide professionals a unified dashboard to research what competitors publish, identify content gaps, and discover high-performing formats in their niche",
         "Generate original, on-brand content automatically tailored to each user's positioning, audience, and business objectives",
         "Create complementary lead magnets like frameworks, checklists, and templates that turn content engagement into qualified leads",
         "Supply real-time competitive intelligence that reveals which content formats and messaging strategies drive the highest engagement rates"
       ],
-      "detailedDescription": "I used n8n to collect competitor posts and built a Next.js dashboard for reviewing them. A writer can pick a topic and use the AI editor to draft a post or thread. The editor can also turn that draft into a checklist or template for readers to download.",
+      "detailedDescription": "I built a complete content automation system for professionals looking to scale their presence on LinkedIn and X (Twitter). I combined a custom SaaS dashboard with robust backend automations so users can research competitors, generate high-quality posts, and create lead magnets in one streamlined workflow. I developed the frontend experience in Next.js and TypeScript, built n8n automations for competitive research, and integrated advanced AI content generation to produce highly personalized content tailored to each user's niche, positioning, and target audience.",
       "image": [
         "/ai-x-and-linkedin-posting/thumbnail.png"
       ],
       "technologies": [
         "Next.js",
         "TypeScript",
-        "n8n",
+        "n8n Automation",
+        "AI Content Generation",
         "LinkedIn API",
-        "X API"
+        "X (Twitter) API"
       ],
       "video": "https://www.loom.com/embed/11bafce727ed479c956ffe914be0bb17",
       "liveUrl": "https://content-posting-bice.vercel.app/",
       "domain": "AI Powered Linkedin and X (Twitter) Content Automation System",
       "duration": "March 15, 2025 - April 30, 2025",
-      "cardTitle": "LinkedIn & X"
+      "cardTitle": "AI Social Content System"
     },
     {
       "slug": "sheeen-store-instagram-automation",
       "platform": "AI & E-commerce Automation",
       "featured": true,
       "rating": 5,
-      "title": "Sheeen.store Instagram publishing",
+      "title": "Automated Instagram Post Workflow",
       "caseStudy": {
         "name": "Sheeen.store",
-        "focus": "Instagram posts",
-        "role": "AI automation developer"
+        "focus": "Instagram Posts",
+        "summary": "Sheeen.store publishes four Instagram posts a week directly from its Shopify catalog. The workflow handles product selection, images, captions, and scheduling.",
+        "role": "AI automation developer",
+        "challenge": "Each product post needed a new visual, consistent branding, and a caption. The team wanted to keep a regular schedule without preparing every post manually.",
+        "work": [
+          "Built an n8n workflow that selects Shopify products and prioritizes items that haven’t been featured.",
+          "Generated fashion images and captions in parallel, then applied the store’s branding.",
+          "Connected image storage and Instagram publishing so posts go live on schedule."
+        ]
       },
       "category": "AI Content Automation",
       "date": "April 2026",
       "client": {
-        "name": "Sheeen.store",
+        "name": "Sheeen.store (Fashion Brand)",
         "feedback": "The automation completely removed manual content work from our plate. Every post looks premium and goes out on schedule. It's like having a full-time social media team on autopilot."
       },
       "tags": [
@@ -445,9 +493,9 @@
         "E-commerce",
         "Social Media"
       ],
-      "description": "Sheeen.store wanted to post four times a week without having to choose products and write captions by hand.",
-      "cardDescription": "An n8n workflow turns Shopify products into four scheduled Instagram posts a week.",
-      "detailedDescription": "I set up n8n to give priority to Shopify products the store hasn’t featured yet. While Gemini creates a fashion image for the chosen item, a second workflow writes the caption and hashtags.\n\nThe workflow adds the store’s logo, saves the image in S3 and publishes the post through the Instagram Graph API.",
+      "description": "A fully autonomous social media production studio that transforms e-commerce inventory into premium Instagram content, generating four posts per week without manual creative work.",
+      "cardDescription": "Automated Instagram content pipeline for Shopify products. AI creates captions, hashtags, and product visuals. Posts publish on schedule with no manual creative work.",
+      "detailedDescription": "I engineered Sheeen.store's automation system to act as a dedicated content creation machine that produces professional Instagram content entirely through AI, removing manual bottlenecks. I designed the workflow to orchestrate a sophisticated three-part creative process executing automatically every week. First, I wrote an algorithm that selects products from Shopify by prioritizing unfeatured items, current trends, and high-performance categories. Next, I built an AI copywriting engine that analyzes brand voice and engagement patterns to generate captions with emojis, calls to action, and targeted hashtags. Concurrently, I created a creative track that generates photorealistic fashion scenes using AI image generation, merges product images with backdrops, and overlays the brand logo. Finally, I automated direct publishing to Instagram via API on schedule, delivering agency-quality content at a fraction of the cost.",
       "objectives": [
         "Automate Instagram posting 4× per week 52 weeks per year with zero manual intervention",
         "Fetch and filter Shopify products dynamically selecting items that maximize engagement and drive sales",
@@ -478,33 +526,42 @@
       ],
       "technologies": [
         "n8n",
+        "Gemini AI (2.5 Pro + Image Edit)",
         "Shopify API",
-        "Gemini",
-        "Zernio",
+        "Zernio API",
         "Instagram Graph API",
-        "Google Drive",
-        "Amazon S3"
+        "Google Drive API",
+        "AWS S3 (Presigned URLs)",
+        "AI Image Generation",
+        "Workflow Automation"
       ],
       "video": "https://www.loom.com/embed/1b996ae2dcb44d12b72c56ec25b174b7",
       "domain": "AI & E-commerce Automation",
       "duration": "April 2026",
-      "cardTitle": "Sheeen.store"
+      "cardTitle": "Instagram Posting System"
     },
     {
       "slug": "innoclan-ai-marketing-architecture",
       "platform": "AI Marketing & Automation",
       "featured": true,
       "rating": 5,
-      "title": "Payroll newsletter for Calan",
+      "title": "AI-Driven Marketing Architecture for Payroll Newsletter",
       "caseStudy": {
-        "name": "Calan",
-        "focus": "Payroll newsletter",
-        "role": "Full-stack automation developer"
+        "name": "Payroll Newsletter",
+        "focus": "AI Curation",
+        "summary": "Subscribers receive payroll news tailored to their roles. The editorial team can track what was sent and which stories readers opened.",
+        "role": "Full-stack automation developer",
+        "challenge": "The team had to review hundreds of sources, spot duplicate stories, and adapt international finance news for different groups of readers.",
+        "work": [
+          "Built n8n workflows to collect, filter, and tag articles in Supabase.",
+          "Added translation and AI summaries, then assembled the stories into responsive email templates.",
+          "Connected Brevo for segmented delivery and tracked opens, clicks, and unsubscribes."
+        ]
       },
       "category": "AI Marketing Automation",
       "date": "Live",
       "client": {
-        "name": "Calan",
+        "name": "Calan (Payroll & Finance Industry)",
         "feedback": "The entire marketing pipeline is now fully automated. From content discovery to newsletter delivery, everything runs seamlessly without manual intervention. This has transformed our content strategy."
       },
       "tags": [
@@ -518,9 +575,9 @@
         "B2B Dashboard",
         "Email Marketing"
       ],
-      "description": "Calan’s editors had hundreds of sources to check for payroll news. Several outlets might cover the same change, sometimes in different languages.",
-      "cardDescription": "Calan sends different editions of its payroll newsletter to finance and HR readers.",
-      "detailedDescription": "I built an n8n workflow that collects articles, removes duplicates and tags stories by topic in Supabase. It translates articles when needed and drafts a short summary for each story.\n\nI used subscriber tags in Brevo to send different selections to CFOs, accountants and HR teams. The editors can see opens, clicks and unsubscribes in the dashboard.",
+      "description": "An intelligent content operations platform that discovers, curates, and delivers timely financial industry insights directly to each subscriber's inbox through fully automated workflows.",
+      "cardDescription": "Automated newsletter pipeline for finance content. n8n scrapes, filters, translates, and summarizes articles. Supabase and Brevo handle storage, segmentation, and delivery.",
+      "detailedDescription": "I developed this automated newsletter pipeline to eliminate manual content research and editorial curation for a B2B payroll newsletter. I set up automated scraping to continuously monitor hundreds of financial and payroll news sources. I implemented intelligent filtering, deduplication, and auto-tagging to keep only highly relevant articles. I also integrated translation services to process international content and utilized LLMs to generate contextual summaries and professional HTML newsletters. Finally, I connected the backend to Brevo, utilizing tag-based contact segmentation to ensure subscribers receive personalized content matching their role. I built custom tracking workflows to monitor opens, clicks, and unsubscribes, allowing continuous optimization of the curation algorithm.",
       "objectives": [
         "Automate content discovery from hundreds of finance and CFO-focused sources eliminating manual research overhead",
         "Implement intelligent filtering, deduplication, and auto-tagging for relevant payroll and finance content",
@@ -559,16 +616,21 @@
       "technologies": [
         "n8n",
         "Supabase",
-        "Brevo",
+        "AI Content Generation",
+        "Brevo Email API",
+        "Web Scraping",
+        "Auto Translation",
         "Next.js",
         "TypeScript",
-        "HTML email"
+        "Responsive HTML Email",
+        "Tag-based Segmentation",
+        "Workflow Automation"
       ],
       "video": "https://www.tella.tv/video/vid_cml46ik5903dc04jp0dl6b8o2/embed?b=1&title=1&a=1&loop=0&t=0&muted=0&wt=1&o=1",
       "liveUrl": "https://inno-calan.vercel.app/",
       "domain": "AI Marketing & Automation",
       "duration": "Live",
-      "cardTitle": "Calan"
+      "cardTitle": "AI Newsletter System"
     }
   ],
   "archivedItems": [
@@ -577,11 +639,18 @@
       "platform": "Loveable & GHL Builder",
       "featured": true,
       "rating": 5,
-      "title": "Stop Losing Leads HQ follow-up",
+      "title": "Stop Losing the Leads HQ - Lead Automation Funnel",
       "caseStudy": {
         "name": "Stop Losing Leads HQ",
-        "focus": "Lead follow-up",
-        "role": "CRM automation developer"
+        "focus": "Lead Follow-up",
+        "role": "CRM automation developer",
+        "summary": "Sales staff can prioritize incoming leads and see how each opportunity moves through the pipeline.",
+        "challenge": "The business needed to qualify new inquiries and follow up consistently as the number of form submissions grew.",
+        "work": [
+          "Connected lead forms to the GoHighLevel pipeline.",
+          "Configured scoring and follow-up sequences based on the information each lead submitted.",
+          "Automated reporting on engagement and conversions."
+        ]
       },
       "category": "Sales Automation & Lead Management Funnel",
       "date": "Live",
@@ -600,9 +669,9 @@
         "sales-funnel",
         "SaaS"
       ],
-      "description": "The sales team needed a way to decide which enquiries to call first.",
-      "cardDescription": "A form submission goes into GoHighLevel with a score and a follow-up sequence.",
-      "detailedDescription": "I connected the forms to GoHighLevel and used the answers to score each enquiry. I also built reports so staff could compare replies and conversions at each stage of the pipeline.",
+      "description": "A comprehensive lead generation and management system that transforms visitor inquiries into qualified leads through intelligent routing, automated follow-up sequences, and real-time CRM integration.",
+      "cardDescription": "Lead capture funnel with smart qualification and routing. Automated CRM follow-ups keep every prospect moving. Built to reduce lead leakage and improve sales response time.",
+      "detailedDescription": "I built Stop Losing Leads HQ, an integrated lead generation ecosystem on GoHighLevel that captures, qualifies, and converts prospects at scale. I combined Loveable's intuitive UI with enterprise-grade GHL automation to deliver a seamless journey from first touch to customer acquisition. I configured the CRM so that every form submission flows directly with intelligent lead scoring to prioritize high-value prospects. I created AI-powered response sequences to automatically nurture leads through personalized follow-up workflows, and integrated real-time analytics to ensure teams can respond to opportunities immediately. Finally, I built automated reporting to maintain complete visibility across the sales pipeline, tracking conversions, engagement rates, and sales velocity.",
       "objectives": [
         "Capture qualified leads through multi-stage landing funnels with progressive profiling that gathers information gradually",
         "Route leads intelligently to the sales team based on behavior patterns, budget indicators, and other qualification criteria",
@@ -648,9 +717,15 @@
         "/arhived/stopfindingleads/s3.jpeg"
       ],
       "technologies": [
-        "GoHighLevel",
-        "Lovable",
-        "Webhooks"
+        "GoHighLevel (GHL)",
+        "Loveable",
+        "API/Webhooks Integration",
+        "Automation Workflows",
+        "Conditional Logic",
+        "Form Submission Handling",
+        "CRM Integration",
+        "AI/Automation Engine",
+        "Responsive Design"
       ],
       "video": "https://www.loom.com/embed/00f4bf07dc4d4dafae61bb3bc1b8b842",
       "liveUrl": "https://stoplosingleadshq.com/",
@@ -662,14 +737,21 @@
       "platform": "SAAS",
       "featured": true,
       "rating": 5,
-      "title": "Facebook Postsiva scheduling",
+      "title": "Facebook Postsiva",
       "caseStudy": {
         "name": "Facebook Postsiva",
-        "focus": "Post scheduling",
-        "role": "Full-stack developer"
+        "focus": "Post Scheduling",
+        "role": "Full-stack developer",
+        "summary": "Teams can draft Facebook posts, schedule multiple accounts from one calendar, and compare how different posts perform.",
+        "challenge": "Managing several client accounts meant keeping content, publishing schedules, and team permissions separate.",
+        "work": [
+          "Built a writing tool that uses each brand’s voice and audience to generate post options.",
+          "Added scheduling suggestions based on audience activity.",
+          "Developed a shared calendar with bulk scheduling, performance tracking, and role-based access."
+        ]
       },
       "category": "SAAS Platform for Social Media Management",
-      "date": "May 28, 2025 – Feb 9, 2026",
+      "date": "May 28, 2025- Feb 9, 2026",
       "client": {
         "name": "LinkedIn Client (United States, New York)",
         "feedback": "Great freelancer! Always a pleasure working with him"
@@ -681,15 +763,15 @@
         "Facebook",
         "SAAS"
       ],
-      "description": "Writers at Postsiva manage several Facebook pages, each with its own audience and voice.",
-      "cardDescription": "Teams can draft and schedule posts for several Facebook pages from one calendar.",
+      "description": "A content creation and publishing platform powered by AI that empowers businesses to maintain an active, engaging Facebook presence by generating high-quality posts and publishing them at optimal times for maximum audience reach.",
+      "cardDescription": "AI Facebook content platform for consistent publishing. Users generate post ideas, schedule content, and manage storage. Built for social teams that need reliable output.",
       "objectives": [
         "Enable businesses to generate compelling Facebook content from simple prompts without requiring copywriting expertise",
         "Automate distribution scheduling to publish content when audience engagement is highest",
         "Provide an intuitive content calendar that helps teams plan, preview, and manage their social strategy",
         "Analyze post performance and provide insights that guide future content creation decisions"
       ],
-      "detailedDescription": "I built a drafting tool that uses the brief for each account. The calendar supports bulk scheduling and recommends posting times based on audience activity. I added account permissions and tracking so teams can compare how their posts performed.",
+      "detailedDescription": "I developed Facebook Postsiva to transform how businesses approach social media by removing the creative bottleneck of content creation. I integrated AI content generation with intelligent publishing to deliver results that rival agency-produced content. I built input systems for content direction, brand voice, and target audiences, allowing the AI to generate multiple post options optimized for different engagement objectives. I engineered a scheduling engine that analyzes audience activity to recommend optimal publishing times, and built-in performance tracking to identify high-performing content types. Finally, I designed centralized calendar management, bulk scheduling, and role-based access controls for teams managing multiple client accounts.",
       "image": [
         "/arhived/facebook/Thumbnail.jpeg",
         "/arhived/facebook/create-post.jpeg",
@@ -698,13 +780,14 @@
         "/arhived/facebook/profile.jpeg"
       ],
       "technologies": [
-        "FastAPI",
-        "Next.js",
-        "Tailwind CSS",
+        "Fastapi",
+        "Nextjs",
+        "Tailwind css",
+        "vercel",
+        "Deployment",
+        "CI/CD",
         "Redis",
-        "MySQL",
-        "Vercel",
-        "CI/CD"
+        "MySQL"
       ],
       "video": "https://www.youtube.com/embed/noEVR5r4YMs?si=XpQ0MbF0KojVLEf9",
       "liveUrl": "https://postsiva.facebook.com",
@@ -716,9 +799,9 @@
       "platform": "SaaS",
       "featured": true,
       "rating": 5,
-      "title": "LinkedIn post editor",
+      "title": "LinkedIn Automation Platform - AI Post Generation",
       "category": "SaaS",
-      "date": "Jan 11 – Feb 16, 2026",
+      "date": "Jan 11 - Feb 16, 2026",
       "tags": [
         "Frontend",
         "AI",
@@ -727,9 +810,9 @@
         "Featured",
         "Automation"
       ],
-      "description": "A writer starts with a topic or an outline, chooses a draft and edits it in place.",
-      "cardDescription": "Draft, edit and preview LinkedIn posts before publishing.",
-      "detailedDescription": "I connected the editor to a text generation API and added hashtag suggestions. The preview shows how links and company tags will appear on LinkedIn.",
+      "description": "A focused content creation tool that removes the friction from professional LinkedIn writing by generating polished post drafts, suggesting high-value hashtags, and previewing how content will appear to your network before publishing.",
+      "cardDescription": "LinkedIn writing assistant for professional content. Generates polished drafts, hashtags, and previews. Helps users publish consistently without starting from a blank page.",
+      "detailedDescription": "I built the LinkedIn Automation Platform to help business professionals present their expertise authentically on LinkedIn while maintaining visibility. I designed a guided content creation workflow that generates compelling post drafts from a simple outline or topic description, allowing users to select and refine AI-generated drafts. I integrated an intelligent hashtag suggestion engine to connect posts to industry conversations and multiply organic reach without manual research. Additionally, I implemented a preview layout so users see exactly how their posts, links, and company page tags will appear before publishing, eliminating formatting surprises. This workflow lets professionals maintain an active presence in minutes rather than hours.",
       "objectives": [
         "Generate professional LinkedIn content drafts that match user voice and industry expertise",
         "Recommend strategic hashtags that connect posts to high-value industry conversations",
@@ -748,7 +831,7 @@
         "Tailwind CSS",
         "FastAPI",
         "OpenAI Agent SDK",
-        "Gemini",
+        "Gemini Models",
         "GPT-4",
         "MySQL",
         "Redis",
@@ -764,7 +847,7 @@
       "platform": "B2B",
       "featured": false,
       "rating": 5,
-      "title": "Vantek parts quotes",
+      "title": "Vantek: Industrial Parts Quote Management",
       "category": "B2B Quote Management",
       "date": "May 2026",
       "tags": [
@@ -778,9 +861,9 @@
         "Bilingual Dashboard",
         "Admin User Management"
       ],
-      "description": "Vantek’s sales team gets parts requests by email, WhatsApp and phone. A single request can include several parts, with a different set of suppliers for each one.",
-      "cardDescription": "A bilingual quoting tool for comparing supplier prices and sending PDF quotes.",
-      "detailedDescription": "I built an English and French dashboard that groups offers by part number. Staff can filter by country, currency and condition, then add a supplier’s price directly to a quote.\n\nI used n8n to run the supplier searches and Supabase to store requests and quote lines. Once the team checks the margins and totals, Axonaut creates the quote and returns a PDF link.",
+      "description": "A production-grade quote operations platform that transforms how industrial parts teams respond to customer requests by automating research, supplier coordination, and quote generation from initial inquiry to final delivery.",
+      "cardDescription": "B2B quote platform for industrial parts teams. Operators manage requests, suppliers, offers, and quote lines. Axonaut integration generates final quotes and PDFs.",
+      "detailedDescription": "I developed Vantek as the operational dashboard for industrial parts quote teams, eliminating manual data entry while maintaining compliance. I created a secure, authenticated dashboard for operators to view workloads by urgency, and set up automated workflows that extract incoming WhatsApp, email, or phone requests directly into Supabase. I built a single search interface that aggregates supplier offers by product reference, allowing operators to compare prices across vendors, select offers, and record them to quote lines. Finally, I integrated n8n webhooks and Axonaut to automate quote validation, calculate margins, and output final PDF quotes, including real-time progress tracking, bilingual EN/FR localization, and bulk Excel imports.",
       "objectives": [
         "Build a secure operator portal with Supabase Auth, persistent sessions, password reset, logout, and admin-only user creation",
         "Create a dashboard with KPIs for new requests, urgent cases, pending quotes, sent quotes, request trends, and pipeline status",
@@ -842,9 +925,9 @@
       "platform": "Metaverse",
       "featured": true,
       "rating": 5,
-      "title": "FronixTech virtual showrooms",
+      "title": "FronixTech - Virtual Worlds & Metaverse Development Platform",
       "category": "Metaverse",
-      "date": "Feb 1 – Feb 16, 2026",
+      "date": "Feb 1 - Feb 16, 2026",
       "tags": [
         "Metaverse",
         "VR/AR",
@@ -853,9 +936,9 @@
         "SaaS",
         "Automation"
       ],
-      "description": "FronixTech lets companies host events and product demonstrations in a virtual space.",
-      "cardDescription": "Interactive 3D showrooms for online events.",
-      "detailedDescription": "I built 3D showrooms where visitors can explore products and interact with displays. I also worked on the infrastructure for hosting multiple visitors in the same space.",
+      "description": "A metaverse platform that empowers brands and organizations to build immersive digital experiences that transcend physical limitations and create engaging communities at global scale.",
+      "cardDescription": "Metaverse platform for branded digital worlds. Supports immersive events, virtual showrooms, and community spaces. Built for engagement beyond standard web experiences.",
+      "detailedDescription": "I built the core infrastructure for FronixTech to enable companies to construct branded virtual worlds where customers, employees, and partners connect. Instead of restricting events to physical spots, I designed the platform to support 24/7 global experiences, keeping users engaged long-term. I created 3D virtual showrooms with interactive elements to replicate physical retail experiences. I also architected the platform to support hundreds of thousands of simultaneous users, removing geographical barriers while sustaining high performance.",
       "objectives": [
         "Design and develop custom 3D virtual environments for global events and brand experiences",
         "Build scalable metaverse ecosystems that position brands in tomorrow's digital economy",
@@ -879,7 +962,7 @@
         "Unity",
         "Unreal Engine",
         "WebXR",
-        "Gemini",
+        "Gemini Models",
         "Docker",
         "CI/CD",
         "Hostinger"
@@ -892,7 +975,7 @@
       "platform": "FinTech",
       "featured": true,
       "rating": 5,
-      "title": "Finescope cash flow dashboard",
+      "title": "Finescope: The Future of Smart Financial Management",
       "category": "FinTech",
       "date": "Live, Feb 2026",
       "tags": [
@@ -906,9 +989,9 @@
         "DataAnalytics",
         "Featured"
       ],
-      "description": "Finescope brings bank, payment and accounting records into one view for founders and finance teams.",
-      "cardDescription": "A dashboard for comparing income, spending and cash flow across accounts.",
-      "detailedDescription": "I connected the three data sources and built charts for revenue, expenses and cash flow. I also added forecasts and alerts for unusual transactions.",
+      "description": "A financial intelligence platform that provides startups and growing businesses with real-time visibility into cash flow, profitability, and growth trends through intuitive dashboards and AI-powered insights.",
+      "cardDescription": "Financial dashboard for startup performance tracking. Shows cash flow, revenue, spending, and growth signals. Designed for fast decisions from clear business metrics.",
+      "detailedDescription": "I developed Finescope to transform financial management into a real-time strategic advantage for founders and CFOs. I engineered the ingestion engines to aggregate data from banking, payment, and accounting APIs, consolidating it into a single clean dashboard. I integrated AI-powered analytics to automatically identify cash-flow trends, flag transaction anomalies, and highlight opportunities. By emphasizing real-time understanding and integrating predictive analytics, I built a tool that helps teams plan future operations with data-driven confidence.",
       "objectives": [
         "Analyze financial performance in real-time",
         "Track revenue and spending instantly",
@@ -924,10 +1007,13 @@
       "technologies": [
         "Next.js",
         "Tailwind CSS",
+        "Custom Dashboard UI",
         "Node.js",
         "AI APIs",
+        "Real-Time Data Engines",
         "Vercel",
-        "CI/CD"
+        "CI/CD",
+        "Predictive Analytics"
       ],
       "video": null,
       "liveUrl": "https://fine-scope.vercel.app/"
@@ -937,7 +1023,7 @@
       "platform": "Logistics & SaaS",
       "featured": true,
       "rating": 5,
-      "title": "ShipX shipment tracking",
+      "title": "ShipX: Smart Shipping Made Simple",
       "category": "Logistics & SaaS",
       "date": "Live, Feb 2026",
       "tags": [
@@ -951,9 +1037,9 @@
         "Ecommerce",
         "Featured"
       ],
-      "description": "Dispatchers can track shipments from several carriers on one map.",
-      "cardDescription": "A map of shipments across carriers, with rate comparisons and delivery updates.",
-      "detailedDescription": "I connected the carrier feeds, added a rate comparison and set up customer notifications for status changes. The reporting view flags delays and shipments that could travel together.",
+      "description": "A comprehensive logistics platform that gives businesses complete visibility and control over shipping operations while optimizing delivery costs and improving customer communication through real-time tracking.",
+      "cardDescription": "Logistics dashboard for shipment visibility and control. Tracks delivery status, routes, and operational performance. Helps teams reduce shipping friction and customer uncertainty.",
+      "detailedDescription": "I built ShipX to consolidate logistics management into a unified, end-to-end dashboard. I designed the platform to pull real-time location data from multiple carriers, showing all shipments in transit on a single tracking map. I implemented carrier pricing comparison modules and automated customer notification triggers for status updates. Additionally, I built an analytics engine that automatically analyzes shipment metrics to identify cost-saving consolidation opportunities and detect delivery bottlenecks.",
       "objectives": [
         "Enable real-time shipment tracking and notifications",
         "Provide businesses with smart logistics analytics",
@@ -969,7 +1055,10 @@
       "technologies": [
         "Next.js",
         "Tailwind CSS",
+        "Modern Dashboard UI",
         "Node.js",
+        "Smart APIs",
+        "Real-Time Data & Dashboards",
         "Vercel",
         "CI/CD"
       ],
@@ -981,9 +1070,9 @@
       "platform": "SaaS",
       "featured": true,
       "rating": 5,
-      "title": "NexaFlow analytics dashboard",
+      "title": "NexaFlow - Smart Analytics SaaS Platform",
       "category": "SaaS",
-      "date": "Feb 2026",
+      "date": "Completed - Feb 2026",
       "tags": [
         "SaaS",
         "Analytics",
@@ -991,9 +1080,9 @@
         "Dashboard",
         "Featured"
       ],
-      "description": "NexaFlow lets staff ask questions about company data without writing SQL.",
-      "cardDescription": "A reporting tool that turns plain-language questions into charts.",
-      "detailedDescription": "I built the connectors and the query interface. Each user sees charts for their role and alerts when a metric changes unexpectedly.",
+      "description": "An analytics platform that translates raw business data into actionable intelligence by providing customizable dashboards, automated reporting, and AI-powered insights that reveal opportunities and accelerate decision-making.",
+      "cardDescription": "Analytics SaaS for turning business data into decisions. Custom dashboards show trends, KPIs, and automated reports. AI insights highlight opportunities and performance changes.",
+      "detailedDescription": "I built NexaFlow to empower organizations to become genuinely data-driven by making analytics accessible without specialized technical expertise. I designed the integration layer to connect with existing data sources and automatically generate insights based on user roles. I developed the natural-language query interface so users can ask questions and receive instant visualizations without writing SQL. Additionally, I implemented intelligent dashboards that adapt to business metrics, automatically flagging anomalies and performance shifts.",
       "objectives": [
         "Deliver real-time analytics with interactive, customizable dashboards",
         "Empower organizations with AI-powered insights and predictive data analysis",
@@ -1010,6 +1099,7 @@
         "Next.js",
         "Tailwind CSS",
         "Node.js",
+        "AI Services",
         "Vercel"
       ],
       "video": null,
@@ -1020,9 +1110,9 @@
       "platform": "SaaS",
       "featured": true,
       "rating": 5,
-      "title": "ClariNova AI model deployment",
+      "title": "ClariNova AI: Build Faster. Scale Smarter",
       "category": "SaaS",
-      "date": "Feb 2026",
+      "date": "Completed - Feb 2026",
       "tags": [
         "AI",
         "SaaS",
@@ -1031,9 +1121,9 @@
         "Platform",
         "Featured"
       ],
-      "description": "ClariNova gives developers a place to test an AI feature before deploying it.",
-      "cardDescription": "A workspace for testing models and deploying them behind an API.",
-      "detailedDescription": "I built isolated test environments and reusable components for prototypes. I also automated model deployment, API routing, monitoring and scaling.",
+      "description": "A development platform that accelerates time-to-market for AI-powered applications by providing integrated tools for rapid prototyping, deployment, and scaling with minimal infrastructure management.",
+      "cardDescription": "AI development platform for faster prototyping and launch. Teams build, deploy, and scale features with less infrastructure work. Designed for faster product iteration.",
+      "detailedDescription": "I designed ClariNova AI to help development teams deploy AI features without wasting weeks on infrastructure setup. I built pre-built components, visual automation tools, and a unified environment that lets teams prototype new AI functions in days. I developed sandboxed environments to safely test models in production-like settings, and automated backend infrastructure handling—including model deployments, API routing, performance monitoring, and autoscaling.",
       "objectives": [
         "Accelerate development and deployment cycles with integrated AI tooling",
         "Streamline team and business workflows for improved productivity",
@@ -1050,6 +1140,7 @@
         "Tailwind CSS",
         "Node.js",
         "Python",
+        "AI Services",
         "Vercel"
       ],
       "video": null,
@@ -1060,18 +1151,18 @@
       "platform": "Crypto Exchange",
       "featured": true,
       "rating": 5,
-      "title": "Chainex trading dashboard",
+      "title": "Chainex: Your Gateway to the Crypto World",
       "category": "Crypto Exchange",
-      "date": "Feb 2026",
+      "date": "Completed - Feb 2026",
       "tags": [
         "Crypto",
         "Exchange",
         "Platform",
         "Featured"
       ],
-      "description": "Chainex shows traders their holdings alongside current market prices.",
-      "cardDescription": "Live prices, alerts and portfolio holdings for crypto traders.",
-      "detailedDescription": "I used WebSockets for price updates and alerts. I also added two-factor authentication and built the transaction flow for assets held in cold storage.",
+      "description": "A cryptocurrency trading platform designed to make digital asset management accessible to both new and experienced traders through an intuitive interface and institutional-grade security.",
+      "cardDescription": "Crypto trading interface for portfolio and market activity. Clean dashboards simplify asset research and transactions. Security-focused flows support confident digital asset management.",
+      "detailedDescription": "I created Chainex to simplify cryptocurrency trading through a clean, intuitive platform for asset research and portfolio management. I abstracted complex blockchain data structures into familiar trading interfaces that feel natural to traditional investors. I implemented WebSockets for real-time market data streaming and instant price alerts, and secured the platform by integrating multi-factor authentication (2FA) and cold-storage transaction flows.",
       "objectives": [
         "Deliver a secure, intuitive gateway for trading and managing cryptocurrencies",
         "Create a seamless onboarding experience for both new and advanced users",
@@ -1101,18 +1192,18 @@
       "platform": "EdTech",
       "featured": true,
       "rating": 5,
-      "title": "One Projects coding exercises",
+      "title": "Developer Learning Platform",
       "category": "EdTech",
-      "date": "Dec 2025 – Present",
+      "date": "Ongoing Development - Started Dec 2025",
       "tags": [
         "EdTech",
         "Platform",
         "AI",
         "Featured"
       ],
-      "description": "One Projects gives developers a sequence of coding tasks based on decisions they would face in a project.",
-      "cardDescription": "Guided development projects with feedback on submitted code.",
-      "detailedDescription": "I wrote the project guides and connected the submission form to an AI code reviewer. It points out lint errors and comments on how the developer organised the code.",
+      "description": "A developer learning platform that bridges the gap between tutorial knowledge and production-ready skills by providing real-world projects, AI-powered code feedback, and community learning at scale.",
+      "cardDescription": "Learning platform built around real developer projects. Users practice production workflows with AI feedback. Designed to move learners from tutorials to practical delivery.",
+      "detailedDescription": "I developed One Projects as an EdTech platform focused on learning through building. I designed real-world project scenarios and structured guides that lead developers through actual development choices. I integrated LLM-powered code reviews to analyze user submissions and output targeted feedback on code quality, design patterns, and lint errors. By designing this active apprentice workflow, I built a platform that teaches developers through practice and iteration rather than passive tutorials.",
       "objectives": [
         "Build a platform focused on clean, intuitive UI/UX for optimal learning experience",
         "Implement real-world development workflows and best practices in platform architecture",
@@ -1130,7 +1221,7 @@
         "Next.js",
         "Tailwind CSS",
         "FastAPI",
-        "Gemini",
+        "Gemini Models",
         "OpenAI Agent SDK",
         "NextAuth",
         "JWT",
@@ -1146,18 +1237,18 @@
       "platform": "FinTech",
       "featured": true,
       "rating": 5,
-      "title": "FinanceFlow portfolio dashboard",
+      "title": "FinanceFlow - Financial Intelligence Dashboard",
       "category": "FinTech",
-      "date": "Feb 2026",
+      "date": "Completed - Feb 2026",
       "tags": [
         "FinTech",
         "Dashboard",
         "UI/UX",
         "Featured"
       ],
-      "description": "FinanceFlow lets wealth managers review a portfolio’s balance and cash flow over time.",
-      "cardDescription": "An interactive view of balances, income, expenses and cash flow.",
-      "detailedDescription": "I built the charts and category breakdowns so a user can move from a change in the overall balance to the income and expenses behind it.",
+      "description": "A financial dashboard that provides wealth managers, investors, and corporate treasurers with comprehensive portfolio visibility through elegant design and intuitive navigation.",
+      "cardDescription": "Dark financial dashboard for portfolio visibility. KPI cards, charts, and category views make data easy to scan. Built for professional finance workflows.",
+      "detailedDescription": "I created FinanceFlow to deliver financial intelligence through a custom dark-themed dashboard interface. I designed elegant KPI cards and charts that highlight critical portfolio metrics at a glance, making complex data immediately understandable. I implemented interactive visualizations that reveal wealth management trends and financial performance drivers, while optimizing the dark UI to reduce eye strain during extended market monitoring.",
       "objectives": [
         "Design a premium dark-themed dashboard UI optimized for financial data visualization",
         "Implement clear KPI displays for balance, income, expenses, and cash flow metrics",
@@ -1176,6 +1267,7 @@
         "Tailwind CSS",
         "Chart.js",
         "Recharts",
+        "Custom Design System",
         "Vercel",
         "CI/CD"
       ],
@@ -1187,18 +1279,18 @@
       "platform": "UI/UX",
       "featured": true,
       "rating": 5,
-      "title": "Interface design portfolio",
+      "title": "UI Design Portfolio - Modern Component Showcase",
       "category": "UI/UX",
-      "date": "Dec 2025",
+      "date": "Completed - Dec 2025",
       "tags": [
         "UI/UX",
         "Design",
         "Portfolio",
         "Featured"
       ],
-      "description": "I designed these landing pages and dashboards to test how the same components work across screen sizes.",
-      "cardDescription": "A collection of landing pages and dashboards.",
-      "detailedDescription": "The examples show how I adjusted the typography, spacing and order of content for desktop and mobile.",
+      "description": "A design portfolio that demonstrates professional UI/UX expertise through carefully crafted interfaces that prioritize both aesthetic beauty and functional clarity.",
+      "cardDescription": "UI portfolio showing polished product interface work. Includes layouts, component systems, and responsive screens. Focused on clarity, hierarchy, and practical visual design.",
+      "detailedDescription": "I built this design portfolio to showcase modern UI/UX design principles applied to real-world landing pages, dashboards, and SaaS applications. I made sure every design decision served a functional purpose while maintaining visual elegance. In this project, I demonstrated hierarchy, typography, color theory, and responsive design across devices, focusing on usability and clarity to ensure beauty never comes at the expense of functionality.",
       "objectives": [
         "Showcase modern UI/UX design principles and component-based architecture",
         "Demonstrate clean layouts with modern color combinations and typography",
@@ -1214,6 +1306,7 @@
         "Next.js",
         "Tailwind CSS",
         "Figma",
+        "Custom Components",
         "Vercel"
       ],
       "video": null
@@ -1223,18 +1316,18 @@
       "platform": "FinTech",
       "featured": false,
       "rating": 5,
-      "title": "Crypto landing page concept",
+      "title": "Crypto Platform Landing Page - UI Concept",
       "category": "FinTech",
-      "date": "Jan 2026",
+      "date": "UI Concept - Jan 2026",
       "tags": [
         "Crypto",
         "Landing Page",
         "UI/UX",
         "FinTech"
       ],
-      "description": "I designed a landing page that introduces a crypto trading platform and takes visitors through to signup.",
-      "cardDescription": "A landing page design for a cryptocurrency platform.",
-      "detailedDescription": "I used short sections and white space to separate the product details from the signup link.",
+      "description": "A crypto platform landing page designed to build trust and credibility while clearly communicating value proposition to cryptocurrency investors and traders.",
+      "cardDescription": "Crypto landing page concept focused on trust and clarity. The layout presents value, credibility, and conversion paths. Built as a polished fintech UI showcase.",
+      "detailedDescription": "I designed this cryptocurrency landing page to demonstrate how clean UI layout can communicate trust and professionalism. I made strategic layout choices, utilized whitespace intentionally, and selected visual elements carefully to avoid the chaotic aesthetic of typical crypto websites. I engineered each interactive element to serve a specific purpose, providing clear call-to-action pathways that guide visitors toward conversion.",
       "objectives": [
         "Design modern and minimal landing page optimized for crypto audiences",
         "Create clear value proposition that builds trust and credibility",

@@ -1,21 +1,20 @@
 {
   "personal": {
-    "name": "Abdul Hannan",
+    "name": "Abdul Hannan ",
     "initials": "AH",
-    "title": "Automation developer",
-    "subtitle": "I use GoHighLevel and n8n to help med spas and clinics book consultations, send reminders and follow up when a patient misses a visit.",
-    "tagline": "GoHighLevel and n8n developer",
+    "title": "Full Stack Automation Developer ",
+    "subtitle": "I'm Abdul Hannan, and I have 2 years of professional experience designing and automating the systems behind med spa growth: lead capture, instant response, booking, reminders and follow-up, all running together so every enquiry is answered, every consultation gets booked and your team spends less time on manual work.",
+    "tagline": "GoHighLevel Expert & AI Automation Developer",
     "profileImage": "/abdul-hannan-portrait.png",
-    "heroImage": "/abdul-hannan-portrait.png",
-    "location": "Lahore, Pakistan"
+    "heroImage": "/abdul-hannan-portrait.png"
   },
   "about": {
     "title": "Meet",
     "highlightedTitle": "ABDUL HANNAN",
     "paragraphs": [
-      "I’m Abdul Hannan, an automation developer based in Lahore, Pakistan. I’ve spent two years working on CRM integrations and booking systems for service businesses.",
-      "When I work with a clinic, I start by mapping out who handles new enquiries, what patients receive after booking and how the front desk follows up after a missed appointment.",
-      "I set up those steps in GoHighLevel and use n8n to connect the other tools a team already uses. I also build custom dashboards in Next.js."
+      "I'm Abdul Hannan, a GoHighLevel and AI automation specialist based in Lahore, Pakistan, working with med spas and aesthetic clinics. I help clinics stop losing consultations and bookings to slow replies and manual follow-up.",
+      "I build the booking pages, calendars and CRM pipelines in GoHighLevel, then automate the confirmations, reminders and follow-ups around them over SMS and email. Leads from Meta and Google ads are captured, tagged and answered instantly, and n8n workflows, webhooks and AI chatbots or voice agents connect everything to your other tools.",
+      "The outcome: new leads get a reply in seconds, consultations book themselves, reminders send themselves, and your front desk gets its time back."
     ]
   },
   "navigation": [
@@ -47,10 +46,10 @@
       "iconColor": "blue",
       "title": "Automation and System Expert",
       "location": "United States",
-      "period": "Aug 2026 – Present",
+      "period": "Aug 2026 - Present",
       "description": [
-        "Set up forms, CRM pipelines and booking calendars for clients.",
-        "Connect new enquiries to SMS and email follow-ups."
+        "Design and run the automation systems behind client lead capture, follow-up and booking.",
+        "Connect CRM, messaging and workflow tools into one system so enquiries are answered quickly and manual work is cut down."
       ],
       "skills": [
         "GoHighLevel",
@@ -66,10 +65,10 @@
       "iconColor": "blue",
       "title": "Junior Automation Expert",
       "location": "United States",
-      "period": "Oct 2026 – Present",
+      "period": "Oct 2026 - Present",
       "description": [
-        "Build and test n8n workflows that move data between the team’s tools.",
-        "Maintain existing integrations and troubleshoot failed runs."
+        "Build and maintain automation workflows that connect business tools and remove repetitive manual work.",
+        "Support the team on integrations, testing and day-to-day improvements to live automations."
       ],
       "skills": [
         "n8n",
@@ -83,11 +82,12 @@
       "icon": "work",
       "iconColor": "blue",
       "title": "Freelance Automation Systems Specialist",
-      "location": "Remote · Upwork and Fiverr",
-      "period": "2023 – Present",
+      "location": "Remote (Global Clients / Upwork / Fiverr)",
+      "period": "2023 - Present",
       "description": [
-        "Build client dashboards and booking pages with Next.js, React and Tailwind CSS.",
-        "Connect GoHighLevel and n8n to client tools for lead follow-up and customer support."
+        "Architected and delivered custom software solutions, SaaS products, and high-converting marketing funnels for numerous international clients.",
+        "Integrated intelligent AI automations using n8n and GoHighLevel to overhaul client lead generation and cut down customer support workloads.",
+        "Developed highly responsive, beautiful frontend architectures using Next.js, React, and Tailwind CSS tailored closely to client expectations."
       ],
       "skills": [
         "Next.js",
@@ -107,8 +107,10 @@
       "location": "Lahore, Pakistan",
       "period": "Present",
       "description": [
-        "Develop web applications with React and Next.js.",
-        "Set up GoHighLevel workflows for the team and work with colleagues on interface changes."
+        "Design and develop high-performance web applications using modern frontend technologies.",
+        "Automate business processes and workflows using Gohighlevel to enhance operational efficiency.",
+        "Collaborate with cross-functional teams to deliver seamless user experiences and innovative solutions.",
+        "Stay up-to-date with the latest industry trends and technologies to continuously improve skills and deliver exceptional results."
       ],
       "skills": [
         "Next.js",
@@ -135,12 +137,13 @@
       "type": "education",
       "icon": "school",
       "iconColor": "amber",
-      "title": "Bachelor’s in Computer Science",
+      "title": "Bachelors in Computer Science",
       "location": "Virtual University of Pakistan",
-      "period": "Sep 2024 – Feb 2028",
+      "period": "Sep 2024  - Feb 2028",
       "description": [
-        "Coursework includes algorithms, databases, operating systems and networks.",
-        "Specialisation in machine learning, natural language processing and computer vision."
+        "Core Courses: Data Structures and Algorithms, Operating Systems, Database Systems, Software Engineering, Computer Networks, Artificial Intelligence",
+        "Specialization Courses: Machine Learning, Deep Learning, Natural Language Processing, Computer Vision, Big Data",
+        "Audit Courses: Cloud Computing, Semantic Web"
       ],
       "skills": [
         "Computer Science Fundamentals",
@@ -154,12 +157,13 @@
       "type": "education",
       "icon": "school",
       "iconColor": "amber",
-      "title": "Diploma in Computer Information Technology",
+      "title": "Diploma in Computer Imforamation Technology",
       "location": "Pak Polytechnic Institute, Lahore",
-      "period": "Sep 2020 – Aug 2023",
+      "period": "Sep 2020 - Aug 2023",
       "description": [
-        "Studied programming, databases, web development and network security.",
-        "Coursework included Java web development and database management with MySQL."
+        "Core Courses: Programming Fundamentals, Data Structures, Database Management, Web Development, Computer Networks",
+        "Specialization Courses: Web Application with java , Network Security , Database Management with MySQL ",
+        "Audit Courses: Physics"
       ],
       "skills": [
         "Programming Fundamentals",
@@ -211,7 +215,7 @@
         "AI Strategy",
         "AI Applications"
       ],
-      "description": "AI applications and ethics."
+      "description": "Comprehensive course covering the fundamentals of AI, its applications, and ethical considerations in the modern world."
     },
     {
       "title": "Introduction to Frontend Development",
@@ -228,7 +232,7 @@
         "React",
         "Frontend Development"
       ],
-      "description": "Web development with HTML, CSS, JavaScript and React."
+      "description": "In-depth introduction to frontend development, covering essential technologies and frameworks for building responsive and interactive web applications."
     },
     {
       "title": "C++ Essentials",
@@ -245,7 +249,7 @@
         "Algorithms",
         "Software Development"
       ],
-      "description": "Object-oriented programming, data structures and algorithms in C++."
+      "description": "Comprehensive course on C++ programming, covering core concepts, object-oriented programming, data structures, and algorithms for software development."
     }
   ],
   "footer": {
@@ -281,43 +285,43 @@
   "services": [
     {
       "id": "ghl-booking-systems",
-      "title": "Appointment booking",
-      "description": "I set up calendars for each service and connect the booking form to the client’s record in GoHighLevel.",
+      "title": "GoHighLevel Booking Systems",
+      "description": "End-to-end appointment booking in GoHighLevel: service menus, calendars for each appointment type, and booking forms, with every booking landing straight in your calendar and CRM pipeline.",
       "image": "/generated/service-ghl-booking-systems.webp",
       "fallbackImage": "/images/services/ghl-booking-systems.svg"
     },
     {
       "id": "follow-up-automation",
-      "title": "Reminders and follow-up",
-      "description": "Patients get a confirmation when they book, a reminder before the appointment and a message if they miss it.",
+      "title": "Follow-up & Reminder Automations",
+      "description": "Automated SMS and email confirmations, reminders, and follow-ups that reduce no-shows and keep leads warm without anyone on your team sending messages by hand.",
       "image": "/generated/service-follow-up-automation.webp",
       "fallbackImage": "/images/services/follow-up-automation.svg"
     },
     {
       "id": "crm-pipelines",
-      "title": "CRM setup",
-      "description": "I organise contacts by service and booking stage so staff can see who still needs a call.",
+      "title": "CRM Setup & Pipeline Management",
+      "description": "CRM configuration with clean contact records, tags, custom fields, and pipeline stages, so you can see where every lead and client stands at a glance.",
       "image": "/generated/service-crm-pipelines.webp",
       "fallbackImage": "/images/services/crm-pipelines.svg"
     },
     {
       "id": "n8n-ai-automation",
-      "title": "n8n integrations",
-      "description": "I connect GoHighLevel to other apps through APIs and webhooks. I also build chat assistants that answer questions using live product data.",
+      "title": "n8n, Webhooks & AI Automation",
+      "description": "Custom n8n workflows and webhook integrations that connect GoHighLevel with your other tools, with AI steps where they save time, such as drafting content, qualifying leads, or routing messages.",
       "image": "/generated/service-n8n-ai-automation.webp",
       "fallbackImage": "/images/services/n8n-ai-automation.svg"
     },
     {
       "id": "funnels-lead-gen",
-      "title": "Ad enquiries",
-      "description": "I connect Meta and Google Ads to your CRM so staff can see which campaign brought in a call or form submission.",
+      "title": "Sales Funnels & Lead Generation",
+      "description": "Funnels, landing pages, and lead capture forms built in GoHighLevel and wired into automations that nurture and convert prospects automatically.",
       "image": "/generated/service-funnels-lead-gen.webp",
       "fallbackImage": "/images/services/funnels-lead-gen.svg"
     },
     {
       "id": "newsletter-content-ops",
-      "title": "Newsletters and social posts",
-      "description": "I build workflows that turn source articles into newsletters and Shopify products into scheduled Instagram posts.",
+      "title": "Newsletter & Content Operations",
+      "description": "Automated newsletters and content workflows that keep your audience engaged on a consistent schedule while removing the repetitive manual steps.",
       "image": "/generated/service-newsletter-content-ops.webp",
       "fallbackImage": "/images/services/newsletter-content-ops.svg"
     }
