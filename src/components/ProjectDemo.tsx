@@ -1,8 +1,9 @@
 "use client";
 
 import Image from "next/image";
-import { ArrowUpRight, LoaderCircle } from "lucide-react";
-import { useState, useSyncExternalStore, type ReactNode } from "react";
+import { ArrowUpRight } from "lucide-react";
+import { useEffect, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
+import styles from "./ProjectDemo.module.css";
 
 function subscribeToMotion(change: () => void) {
   const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -65,36 +66,73 @@ export default function ProjectDemo({
   // Wait for browser preferences before requesting the player, so it only loads once.
   const autoplay = useSyncExternalStore(subscribeToMotion, autoplayAllowed, () => null);
   const { embed, watch, name } = playerLinks(src, !!autoplay);
-  const [loaded, setLoaded] = useState("");
+  const player = useRef<HTMLIFrameElement>(null);
+  const [frameLoaded, setFrameLoaded] = useState("");
+  const [loomReady, setLoomReady] = useState("");
+  const ready = name === "Loom" ? loomReady === embed : frameLoaded === embed;
+
+  useEffect(() => {
+    const frame = player.current;
+    if (!frame || name !== "Loom" || ready) return;
+
+    // Loom's iframe loads before its player paints a usable preview.
+    function onMessage(event: MessageEvent) {
+      if (event.origin !== "https://www.loom.com" || event.source !== frame?.contentWindow) return;
+      let message = event.data;
+      if (typeof message === "string") {
+        try {
+          message = JSON.parse(message);
+        } catch {
+          return;
+        }
+      }
+      if (message?.context === "player.js" && message.event === "ready") setLoomReady(embed);
+    }
+
+    window.addEventListener("message", onMessage);
+    // Still reveal the player if Loom doesn't send its ready event.
+    const fallback = frameLoaded === embed ? window.setTimeout(() => setLoomReady(embed), 1800) : undefined;
+    return () => {
+      window.removeEventListener("message", onMessage);
+      window.clearTimeout(fallback);
+    };
+  }, [autoplay, embed, frameLoaded, name, ready]);
 
   return (
     <figure id="demo-video" className="scroll-mt-20 lg:scroll-mt-6">
       <div className="relative aspect-video overflow-hidden rounded-xl bg-black shadow-xl ring-1 ring-white/10 @xl:rounded-[20px]">
-        {loaded !== embed && (
-          <div className="absolute inset-0 grid place-items-center">
-            <Image
-              src={poster}
-              alt=""
-              fill
-              priority
-              sizes="(max-width: 1024px) 100vw, 976px"
-              className="object-cover object-top opacity-60"
-            />
-            <span
-              role="status"
-              className="relative flex items-center gap-2 rounded-full bg-black/75 px-4 py-2 text-sm text-white backdrop-blur-sm"
-            >
-              <LoaderCircle className="size-4 motion-safe:animate-spin" /> Loading demo
-            </span>
+        <div className={styles.preview} data-ready={ready} aria-hidden={ready} role="status">
+          <Image
+            src={poster}
+            alt=""
+            fill
+            priority
+            sizes="(max-width: 1024px) 100vw, 976px"
+            className={styles.artwork}
+          />
+          <div className={styles.wave} aria-hidden="true">
+            {Array.from({ length: 9 }, (_, index) => (
+              <span
+                key={index}
+                style={{ height: `${100 - index * 11}%`, animationDelay: `${index * 65}ms` }}
+              />
+            ))}
           </div>
-        )}
+          <div className={styles.timeline}>
+            Loading demo
+            <div className={styles.track} aria-hidden="true" />
+          </div>
+        </div>
         {autoplay !== null && (
           <iframe
+            key={embed}
+            ref={player}
             title={`${title} demo`}
             src={embed}
-            onLoad={() => setLoaded(embed)}
-            className="absolute inset-0 size-full border-0 opacity-0 motion-safe:transition-opacity data-[ready=true]:opacity-100"
-            data-ready={loaded === embed}
+            onLoad={() => setFrameLoaded(embed)}
+            className="absolute inset-0 size-full border-0 opacity-0 motion-safe:transition-opacity motion-safe:duration-300 data-[ready=false]:pointer-events-none data-[ready=true]:opacity-100"
+            data-ready={ready}
+            tabIndex={ready ? 0 : -1}
             allow="autoplay; fullscreen; picture-in-picture; encrypted-media"
           />
         )}

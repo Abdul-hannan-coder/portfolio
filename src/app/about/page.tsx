@@ -1,61 +1,48 @@
+import type { Metadata } from "next";
 import Footer from "@/components/Footer";
 import TechnologiesSection from "@/components/TechnologiesSection";
 import { AnimatedServices } from "@/components/ui/animated-services";
 import Testimonials from "@/components/Testimonials";
 import portfolioData from "@/lib/portfolio-data";
-import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About: AI Automation Systems for Med Spas",
+  title: "About",
   alternates: { canonical: "/about" },
-  description: "About Abdul Hannan, an AI automation systems expert in Lahore with 2 years of experience building booking and follow-up systems for med spas.",
+  description:
+    "Abdul Hannan is an automation developer in Lahore, Pakistan. He builds booking systems and CRM integrations for med spas and clinics.",
 };
 
 export default function About() {
-  const { about, testimonials } = portfolioData;
+  const { about, services, testimonials } = portfolioData;
 
   return (
-    <main className="flex-1 flex flex-col min-w-0">
-      <div className="max-w-5xl mx-auto w-full">
-        {/* About: same plain heading and prose as the amna-portfolio */}
-        <section className="mb-16 relative">
-          <h1 className="text-xl font-bold mb-4">About</h1>
-          <div className="max-w-3xl space-y-4 text-base text-on-surface-variant leading-relaxed font-body">
-            {about.paragraphs.map((para: string, index: number) => (
-              <p key={index}>{para}</p>
-            ))}
-          </div>
-        </section>
+    <main className="min-w-0">
+      <header className="mb-12">
+        <h1 className="mb-5 font-headline text-3xl font-bold tracking-tight sm:text-4xl">About</h1>
+        <div className="max-w-3xl space-y-4 leading-relaxed text-stone-300">
+          {about.paragraphs.map((paragraph) => (
+            <p key={paragraph}>{paragraph}</p>
+          ))}
+        </div>
+      </header>
 
-        {/* Services (ported from the amna-portfolio) */}
-        <section className="mb-16">
-          <AnimatedServices
-            title="Services"
-            description="What I build for service businesses, from booking to follow-up."
-            cta={{ label: "Let's work together", href: "/contact" }}
-            data={portfolioData.services.map((service) => ({
-              heading: service.title,
-              descp: service.description,
-              image: service.image,
-              fallbackImage: service.fallbackImage,
-            }))}
-          />
-        </section>
-
-        {/* Technologies (ported from the amna-portfolio) */}
-        <section className="mb-16">
-          <TechnologiesSection />
-        </section>
-
-        {/* Testimonials Section */}
-        {testimonials.length > 0 && (
-          <div className="mb-24">
-            <Testimonials testimonials={testimonials} />
-          </div>
-        )}
-
-        <Footer />
-      </div>
+      <section className="mb-14">
+        <AnimatedServices
+          title="Services"
+          cta={{ label: "See examples", href: "/services" }}
+          data={services.map((service) => ({
+            heading: service.title,
+            descp: service.description,
+            image: service.image,
+            fallbackImage: service.fallbackImage,
+          }))}
+        />
+      </section>
+      <section className="mb-14">
+        <TechnologiesSection />
+      </section>
+      {testimonials.length > 0 && <Testimonials testimonials={testimonials} />}
+      <Footer />
     </main>
   );
 }

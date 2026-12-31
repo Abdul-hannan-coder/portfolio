@@ -1,0 +1,113 @@
+.preview {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+  overflow: hidden;
+  background: #171719;
+  color: var(--color-primary);
+}
+
+.artwork {
+  z-index: -2;
+  object-fit: cover;
+  object-position: top;
+  transform: scale(1.06);
+  filter: blur(clamp(4px, 1.1cqw, 11px));
+}
+
+.preview::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(180deg, #09090b66, #09090b91 60%, #050506ef);
+}
+
+.wave {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: clamp(40px, 8cqw, 78px);
+  aspect-ratio: 0.9;
+  translate: 10% 0;
+}
+
+.wave span {
+  width: 7%;
+  border-radius: 999px;
+  background: currentColor;
+}
+
+.timeline {
+  position: absolute;
+  inset: auto 4% 7%;
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 2cqw, 20px);
+  font-size: clamp(12px, 1.5cqw, 14px);
+  font-weight: 500;
+  color: #fafaf9;
+}
+
+.track {
+  flex: 1;
+  height: 3px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #ffffff30;
+}
+
+.track::after {
+  content: "";
+  display: block;
+  width: 40%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, var(--color-primary), transparent);
+}
+
+.preview[data-ready="true"] {
+  visibility: hidden;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Keep the artwork under the iframe until the crossfade ends. */
+  .preview[data-ready="true"] {
+    transition: visibility 0s 300ms;
+  }
+
+  .preview[data-ready="true"] :is(.wave, .timeline) {
+    opacity: 0;
+    transition: opacity 100ms ease-out;
+  }
+
+  .preview[data-ready="false"] .wave span {
+    animation: pulse 1.9s ease-in-out infinite;
+  }
+
+  .preview[data-ready="false"] .track::after {
+    animation: sweep 1.6s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes pulse {
+  0%,
+  55%,
+  100% {
+    transform: scaleY(1);
+  }
+  25% {
+    transform: scaleY(0.6);
+    opacity: 0.6;
+  }
+}
+
+@keyframes sweep {
+  from {
+    transform: translateX(-45%);
+  }
+  to {
+    transform: translateX(195%);
+  }
+}

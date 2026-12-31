@@ -1,107 +1,77 @@
-import Link from "next/link";
-import Footer from "@/components/Footer";
-import ServicesShowcase from "@/components/ServicesShowcase";
 import type { Metadata } from "next";
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
+import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "GoHighLevel Expert & AI Automation Services",
+  title: "GoHighLevel and n8n services",
   description:
-    "Hire a GoHighLevel expert and AI automation developer: GHL setup and workflows, n8n automation, AI chatbots and lead generation automation for local businesses and agencies.",
+    "Examples of my work with GoHighLevel and n8n, including booking forms, call tracking, Shopify chat and newsletter publishing.",
   alternates: { canonical: "/services" },
 };
 
 const services = [
   {
     id: "gohighlevel-expert",
-    title: "GoHighLevel setup, workflows & CRM automation",
-    body: "As a GoHighLevel expert and developer, I set up sub-accounts, pipelines, forms, funnels and GHL workflows that handle lead intake, tagging, opportunity creation, SMS and email follow-up, appointment booking and call tracking.",
-    proof: [
-      { label: "NelsonJ Salon: Meta lead forms into GHL", href: "/projects/nelsonj-salons" },
-      { label: "Graywater Plumbing: multi-funnel lead routing", href: "/projects/graywater-plumbing" },
-      { label: "Listcatcher: two-step funnel and lead management", href: "/projects/gohighlevel-listcatcher-funnel" },
-    ],
-  },
-  {
-    id: "n8n-workflow-automation",
-    title: "n8n workflow automation",
-    body: "I build n8n workflows that connect your CRM, databases, APIs and AI models, so content, newsletters and lead data move between tools without manual work.",
-    proof: [
-      { label: "Automated Instagram post workflow", href: "/projects/sheeen-store-instagram-automation" },
-      { label: "AI-driven marketing architecture for a payroll newsletter", href: "/projects/innoclan-ai-marketing-architecture" },
-    ],
-  },
-  {
-    id: "ai-automation",
-    title: "AI automation, chatbots & workflow automation",
-    body: "I build AI assistants, chatbots and content pipelines for customer support, sales and social media, wired into your CRM so every conversation becomes trackable lead data.",
-    proof: [
-      { label: "Laptop Station AI assistant", href: "/projects/laptop-station-ai-assistant" },
-      { label: "AI-driven social content and lead generation system", href: "/projects/social-ai-automation" },
+    title: "GoHighLevel setup",
+    body: "I set up forms, calendars and sales pipelines. When someone signs up, the team gets a notification and the customer gets a confirmation by email or text.",
+    examples: [
+      { label: "NelsonJ Salon giveaway", slug: "nelsonj-salons" },
+      { label: "Listcatcher signup form", slug: "gohighlevel-listcatcher-funnel" },
     ],
   },
   {
     id: "lead-generation-automation",
-    title: "Lead generation automation for local businesses",
-    body: "From Meta and Google Ads to the first reply, I automate the path a lead takes: capture, qualify, route to the right team and follow up instantly, so no enquiry sits unanswered.",
-    proof: [],
+    title: "Ad enquiries and call tracking",
+    body: "I connect Meta and Google Ads to your CRM so you can see which campaign brought in a call. I also route enquiries by service or urgency.",
+    examples: [{ label: "Graywater Plumbing repair requests", slug: "graywater-plumbing" }],
+  },
+  {
+    id: "ai-automation",
+    title: "Shopify chat assistants",
+    body: "I connect the chat on your site to your Shopify catalogue. Shoppers can check stock, compare products and look up an order in the same conversation.",
+    examples: [{ label: "Laptop Station shopping assistant", slug: "laptop-station-ai-assistant" }],
+  },
+  {
+    id: "n8n-workflow-automation",
+    title: "Publishing with n8n",
+    body: "I build workflows that collect source material and prepare drafts for editors. For online stores, I can schedule social posts using products from the catalogue.",
+    examples: [
+      { label: "Calan payroll newsletter", slug: "innoclan-ai-marketing-architecture" },
+      { label: "Sheeen.store Instagram posts", slug: "sheeen-store-instagram-automation" },
+      { label: "LinkedIn and X editor", slug: "social-ai-automation" },
+    ],
   },
 ];
 
 export default function Services() {
   return (
-    <main className="flex-1 flex flex-col min-w-0">
-      <div className="max-w-5xl mx-auto w-full">
-        <section className="mb-16">
-          <h1 className="font-headline text-4xl lg:text-6xl font-bold tracking-tighter mb-6 leading-tight break-words">
-            AI Automation System Expert
-          </h1>
-          <p className="text-lg text-on-surface-variant leading-relaxed font-body max-w-3xl">
-            I help businesses capture, nurture and convert more leads with GoHighLevel automation, n8n workflows and AI.
-            Below are the services I offer, with real projects for each.
-          </p>
-        </section>
-
-        <div className="mb-16 -mx-4">
-          <ServicesShowcase />
-        </div>
-
-        <div className="space-y-8 mb-16">
-          {services.map((s) => (
-            <section
-              key={s.id}
-              id={s.id}
-              className="bg-surface-container-low rounded-xl p-6 lg:p-8"
-            >
-              <h2 className="font-headline text-2xl lg:text-3xl font-bold mb-3">{s.title}</h2>
-              <p className="text-on-surface-variant leading-relaxed font-body">{s.body}</p>
-              {s.proof.length > 0 && (
-                <ul className="mt-4 space-y-2 font-label text-sm">
-                  {s.proof.map((p) => (
-                    <li key={p.href}>
-                      <Link href={p.href} className="text-primary underline underline-offset-4">
-                        {p.label}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              )}
-            </section>
-          ))}
-        </div>
-
-        <section className="mb-24 p-6 md:p-12 rounded-xl premium-gradient text-on-primary flex flex-col md:flex-row items-center justify-between gap-6">
+    <main className="min-w-0">
+      <h1 className="mb-8 font-headline text-3xl font-bold tracking-tight sm:text-4xl">Services</h1>
+      {services.map(({ id, title, body, examples }) => (
+        <section
+          key={id}
+          id={id}
+          className="grid scroll-mt-14 gap-3 border-t border-border py-8 md:grid-cols-[1fr_2fr] md:gap-8"
+        >
+          <h2 className="text-xl font-semibold">{title}</h2>
           <div>
-            <h2 className="font-headline text-2xl md:text-3xl font-bold mb-2">Need a GoHighLevel expert?</h2>
-            <p className="font-label opacity-80">Tell me what you want to automate and I will reply with a plan.</p>
+            <p className="max-w-xl leading-relaxed text-stone-300">{body}</p>
+            <ul className="mt-4 space-y-2 text-sm">
+              {examples.map(({ label, slug }) => (
+                <li key={slug}>
+                  <Link
+                    href={`/projects/${slug}`}
+                    className="inline-flex items-center gap-1 text-primary underline-offset-4 hover:underline"
+                  >
+                    {label} <ArrowUpRight className="size-4 shrink-0" aria-hidden />
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
-          <Link
-            href="/contact"
-            className="px-8 py-4 bg-surface text-primary font-bold rounded-lg hover:scale-105 transition-transform"
-          >
-            Start a Conversation
-          </Link>
         </section>
-      </div>
+      ))}
       <Footer />
     </main>
   );

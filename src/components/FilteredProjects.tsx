@@ -6,32 +6,30 @@ import portfolioData from "@/lib/portfolio-data";
 
 export default function FilteredProjects() {
   const { projects } = portfolioData;
-  const displayFilters = ["All Projects", "GoHighLevel", "n8n", "SaaS", "AI"];
+  const displayFilters = ["All", "GoHighLevel", "n8n", "Shopify", "AI"];
   const [activeFilter, setActiveFilter] = useState(displayFilters[0]);
 
-  const filteredProjects = activeFilter === "All Projects"
-    ? projects.items
-    : projects.items.filter(project => {
-      const filterStr = activeFilter.toLowerCase();
-      return (
-        project.category.toLowerCase().includes(filterStr) ||
-        project.tags.some(tag => tag.toLowerCase().includes(filterStr))
-      );
-    });
+  const filteredProjects = projects.items.filter((project) => {
+    if (activeFilter === "All") return true;
+    const terms = [project.category, ...project.tags, ...project.technologies];
+    return terms.some((term) => term.toLowerCase().split(/\W+/).includes(activeFilter.toLowerCase()));
+  });
 
   return (
     <>
-      <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 mb-12">
-        <h3 className="font-headline text-2xl font-bold">{projects.title}</h3>
-        <div className="flex flex-wrap gap-3">
+      <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-7">
+        <h2 className="font-headline text-2xl font-bold">{projects.title}</h2>
+        <div className="flex flex-wrap gap-1.5 sm:gap-2">
           {displayFilters.map((filter) => (
             <button
               key={filter}
+              aria-pressed={activeFilter === filter}
               onClick={() => setActiveFilter(filter)}
-              className={`px-4 py-1.5 rounded-full text-xs font-label transition-colors ${activeFilter === filter
+              className={`px-2 py-2 sm:px-4 sm:py-1.5 rounded-full text-xs font-label transition-colors ${
+                activeFilter === filter
                   ? "bg-primary text-on-primary"
                   : "bg-surface-container-high text-on-surface-variant hover:text-primary"
-                }`}
+              }`}
             >
               {filter}
             </button>
@@ -47,9 +45,9 @@ export default function FilteredProjects() {
             title={project.cardTitle ?? project.title}
             description={project.cardDescription ?? project.description}
             image={project.image[0] || "/abdul-hannan-portrait.png"}
-            imageAlt={`${project.title} project thumbnail`}
+            imageAlt=""
             badge={project.date}
-            tags={project.technologies.slice(0, 4)}
+            tags={project.technologies.slice(0, 3)}
             priority={index < 2}
           />
         ))}
